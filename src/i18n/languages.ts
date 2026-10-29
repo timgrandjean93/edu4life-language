@@ -20,6 +20,7 @@ export const AVAILABLE_LANGUAGES: Language[] = [
   { code: 'bg', name: 'Български', flag: '🇧🇬' },
   { code: 'sv', name: 'Svenska', flag: '🇸🇪' },
   { code: 'sl', name: 'Slovenščina', flag: '🇸🇮' },
+  { code: 'pt', name: 'Português', flag: '🇵🇹' },
   // Add more languages here as they become available:
   // { code: 'fr', name: 'Français', flag: '🇫🇷' },
   // { code: 'es', name: 'Español', flag: '🇪🇸' },

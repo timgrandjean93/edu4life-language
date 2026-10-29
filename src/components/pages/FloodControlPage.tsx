@@ -64,8 +64,9 @@ export const FloodControlPage: React.FC<FloodControlPageProps> = ({
   
   // Calculate input width based on language (Dutch words are longer)
   const getInputWidth = () => {
-    if (isMobile) return currentLanguage === 'nl' ? '180px' : '140px';
-    return currentLanguage === 'nl' ? '250px' : '200px';
+    const wideBlank = currentLanguage === 'nl' || currentLanguage.startsWith('pt');
+    if (isMobile) return wideBlank ? '180px' : '140px';
+    return wideBlank ? '260px' : '200px';
   };
   
   // Hover areas with translations
@@ -471,19 +472,22 @@ export const FloodControlPage: React.FC<FloodControlPageProps> = ({
     // TODO: Navigate to repository
   };
 
+  const normalizeAnswer = (value: string) =>
+    value.toLowerCase().trim().normalize('NFD').replace(/[\u0300-\u036f]/g, '');
+
   const isAnswer1Correct = () => {
     const ans = answer1.toLowerCase().trim();
     const correctAnswer = t('floodControlPage.page3.correctAnswers.answer1').toLowerCase().trim();
-    // Handle common typos/shortened answers
-    return ans === correctAnswer || 
+    // Handle common typos/shortened answers, and ignore accents (e.g. inundação)
+    return normalizeAnswer(ans) === normalizeAnswer(correctAnswer) ||
            (correctAnswer === 'sponge' && (ans === 'pong' || ans === 'spon')) ||
            (correctAnswer === 'spons' && ans === 'spon');
   };
   const isAnswer2Correct = () => {
     const ans = answer2.toLowerCase().trim();
     const correctAnswer = t('floodControlPage.page3.correctAnswers.answer2').toLowerCase().trim();
-    // Handle common typos/shortened answers
-    return ans === correctAnswer || 
+    // Handle common typos/shortened answers, and ignore accents (e.g. inundação)
+    return normalizeAnswer(ans) === normalizeAnswer(correctAnswer) ||
            (correctAnswer === 'flooding' && (ans === 'loodin' || ans === 'floodin')) ||
            (correctAnswer === 'overstroming' && (ans === 'overstromin' || ans === 'overstrom'));
   };

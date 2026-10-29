@@ -13,6 +13,7 @@ import roTranslations from '../locales/ro.json';
 import bgTranslations from '../locales/bg.json';
 import svTranslations from '../locales/sv.json';
 import slTranslations from '../locales/sl.json';
+import ptTranslations from '../locales/pt.json';
 
 i18n
   .use(LanguageDetector) // Detect user language from browser
@@ -54,6 +55,9 @@ i18n
       },
       sl: {
         translation: slTranslations,
+      },
+      pt: {
+        translation: ptTranslations,
       },
     },
     fallbackLng: 'en', // Use English if translation is missing

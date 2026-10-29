@@ -41,7 +41,7 @@ const COUNTRY_TO_LANGUAGE: Record<string, string> = {
   'MK': 'en', // North Macedonia
   'NO': 'en', // Norway
   'PL': 'en', // Poland (will be 'pl' when Polish is added)
-  'PT': 'en', // Portugal
+  'PT': 'pt', // Portugal
   'RO': 'ro', // Romania
   'SM': 'en', // San Marino
   'RS': 'en', // Serbia

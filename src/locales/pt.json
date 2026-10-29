@@ -1,0 +1,1273 @@
+{
+  "common": {
+    "yes": "Sim",
+    "no": "Não",
+    "accept": "Aceitar",
+    "reject": "Recusar",
+    "home": "Início",
+    "next": "Seguinte",
+    "loading": "A carregar...",
+    "close": "Fechar",
+    "tryAgain": "Tentar outra vez",
+    "learnAndTestButton": "Aprende e testa o que sabes",
+    "backToHome": "Voltar ao início"
+  },
+  "header": {
+    "learningActivities": "Atividades de aprendizagem",
+    "externalTools": "Ferramentas externas",
+    "restore4Life": "Restore4Life",
+    "menuItems": {
+      "livingEnvironment": "Ambiente vivo",
+      "mapYourWetland": "Mapeia a tua zona húmida",
+      "exploringHabitats": "Explorar habitats",
+      "floodplainSpongeEffect": "Efeito de esponja da planície aluvial",
+      "climateCarbon": "Clima e carbono",
+      "purification": "Autodepuração",
+      "treatmentWetlands": "Zonas húmidas de tratamento",
+      "aesthetics": "Estética",
+      "sourcesOfInspiration": "Fontes de inspiração",
+      "peopleAndAquatic": "Pessoas e meios aquáticos"
+    },
+    "externalToolsItems": {
+      "blueGreenSpace4All": "Blue-Green Space4All",
+      "wetlandFresk": "Wetland Fresk",
+      "wetland4Life": "Wetland4Life",
+      "exploreWetEduRepository": "Explorar o repositório Wet-Edu"
+    }
+  },
+  "footer": {
+    "copyright": "Copyright © {{year}} Consórcio Restore4Life. Todos os direitos reservados.",
+    "privacyPolicy": "Política de privacidade",
+    "cookiePolicy": "Política de cookies",
+    "termsOfUse": "Termos de utilização",
+    "creativeCommons": "Licenciado ao abrigo da licença CC BY-NC 4.0"
+  },
+  "cookieConsent": {
+    "message": "Este site utiliza cookies para fins analíticos, através do Google Analytics. Pode aceitar ou recusar estes cookies.",
+    "readMore": "Leia mais na nossa política de cookies"
+  },
+  "orientationWarning": {
+    "title": "Roda o ecrã",
+    "description": "Para a melhor experiência, roda o telemóvel para o modo vertical."
+  },
+  "homePage": {
+    "title": "PLANÍCIES ALUVIAIS VIVAS:",
+    "subtitle": "APRENDER, EXPLORAR, RESTAURAR",
+    "subtitle2": "CAIXA DE FERRAMENTAS 4LIFE",
+    "credits": "Créditos"
+  },
+  "languageModal": {
+    "title": "Escolha a sua língua",
+    "detecting": "A detetar a sua localização...",
+    "suggested": "Detetámos que está em",
+    "suggestedQuestion": "Quer usar",
+    "continueWith": "Continuar com"
+  },
+  "pages": {
+    "titles": {
+      "home": "Planícies aluviais vivas: aprender, explorar, caixa de ferramentas Restore4Life",
+      "riparian": "Habitats do ribeiro",
+      "mapwetland": "Mapear a zona húmida",
+      "floodplain": "Ambiente vivo da planície aluvial",
+      "floodcontrol": "Controlo de cheias",
+      "carbon": "Clima e carbono",
+      "selfpurification": "Autodepuração",
+      "art": "Fontes de inspiração",
+      "people": "Pessoas e meios aquáticos",
+      "aesthetics": "Estética",
+      "wetlandfresk": "Wetland Fresk",
+      "wetland4life": "Wetland4Life",
+      "wetlandEduRepo": "Repositório Wet-Edu",
+      "treatmentwetlands": "Zonas húmidas de tratamento",
+      "bluegreen": "Blue-Green Space4All",
+      "environmentalToolbox": "Caixa de ferramentas ambiental",
+      "privacy": "Política de privacidade",
+      "cookies": "Política de cookies",
+      "termsofuse": "Termos de utilização"
+    }
+  },
+  "carbonPage": {
+    "title": {
+      "page0": "Proteção do clima e sumidouro de carbono",
+      "page1": "Reservatórios de carbono na Terra",
+      "page2": "O ciclo do carbono nos ecossistemas continentais"
+    },
+    "intro": {
+      "description": "Aprende como se protege o clima e descobre o papel decisivo dos sumidouros de carbono na mitigação das alterações climáticas.",
+      "accessTeachingMaterials": "Aceder aos materiais didáticos",
+      "openPlatform": "Abrir a plataforma",
+      "opensNewTab": "Abre um novo separador: Zenodo",
+      "exploreRepository": "Explorar o repositório Wet-Edu",
+      "explore": "Explorar"
+    },
+    "page1": {
+      "title": "Associa os ícones aos ecossistemas",
+      "instruction1": "Olha para os ícones por cima do gráfico: cada um mostra um ecossistema diferente.",
+      "instruction2": "O teu desafio:",
+      "instruction3": "Arrasta a etiqueta certa, lá de baixo, para o ponto de interrogação correspondente.",
+      "mobileInstruction": "Toca no sítio certo da imagem",
+      "mobileTryAgain": "Errado — tenta outra vez",
+      "hint": "Pista: repara no que torna cada ecossistema único, como árvores, água, erva ou o relevo.",
+      "checkAnswers": "Verificar respostas",
+      "clickToRemove": "Clica para remover a etiqueta",
+      "correct": "Certo",
+      "incorrect": "Errado",
+      "missed": "Em falta"
+    },
+    "page2": {
+      "instruction": "Passa o cursor sobre a imagem para descobrires o contributo das zonas húmidas para o carbono",
+      "infoText": "As zonas húmidas cobrem apenas 5–6% da superfície terrestre, mas armazenam 20–30% de todo o carbono orgânico do solo",
+      "hoverAreas": {
+        "anthropogenic-release": "Libertação de carbono por ação humana, através da drenagem ou de outra degradação das zonas húmidas. O carbono armazenado é assim oxidado e libertado como CO₂.",
+        "carbon-sequestration": "Sequestro de carbono pela fotossíntese. As plantas retiram CO₂ do ar através da fotossíntese e produzem biomassa.",
+        "natural-release": "Libertação natural de carbono pela respiração e pela decomposição da biomassa.",
+        "carbon-storage": "Armazenamento de carbono na biomassa enterrada no solo e nos sedimentos."
+      },
+      "modal": {
+        "title": "Sabias que...?",
+        "fact": "Os solos da Terra são um enorme reservatório de carbono: guardam três vezes mais carbono do que a atmosfera e quatro vezes mais do que todas as plantas e animais juntos.",
+        "question": "Qual dos ecossistemas do gráfico armazena mais carbono?",
+        "selectEcosystem": "🌿 Escolhe um ecossistema...",
+        "submitAnswer": "Enviar resposta",
+        "nextPage": "Página seguinte",
+        "feedback": {
+          "correct": "Certo! As zonas húmidas armazenam mais carbono.",
+          "incorrect": "Errado. A resposta certa é: zonas húmidas.",
+          "explanation": "As zonas húmidas estão entre os sumidouros de carbono mais eficazes da Terra e armazenam enormes quantidades de carbono no solo e na vegetação."
+        }
+      }
+    },
+    "page3": {
+      "title": "Preenche os espaços",
+      "instruction1": "O nosso planeta tem uma forma espantosa de guardar carbono no solo durante séculos! Mas algumas letras e sílabas das frases abaixo estão escondidas no desenho.",
+      "instruction2": "Consegues descobri-las e completar o texto?",
+      "instruction3": "Clica numa letra da imagem e, a seguir, no espaço correspondente do texto para a colocares. Clica numa letra já colocada para a removeres.",
+      "checkAnswers": "Verificar respostas",
+      "puzzleText": {
+        "part1": "Parte do car",
+        "part2": "no permanece retida no s",
+        "part3": "o durante muito tempo — por vezes cent",
+        "part4": "as ou até milh",
+        "part5": "es de an",
+        "part6": "! ",
+        "part7": "Se o deixarmos sem pertur",
+        "part8": "ção, este carbono do solo permanece em segurança debaixo da te",
+        "part9": "a, em vez de ir para a atmos",
+        "part10": "ra. ",
+        "part11": "O carbono azul, armazenado nas zonas costeiras e nas zonas hú",
+        "part12": "das, também ajuda a abran",
+        "part13": " as alterações climá",
+        "part14": "cas."
+      },
+      "correctAnswers": {
+        "blank1": "bo",
+        "blank2": "ol",
+        "blank3": "en",
+        "blank4": "ar",
+        "blank5": "os",
+        "blank6": "ba",
+        "blank7": "rr",
+        "blank8": "fe",
+        "blank9": "mi",
+        "blank10": "dar",
+        "blank11": "ti"
+      },
+      "blankPositions": {
+        "blank1": "afterPart1",
+        "blank2": "afterPart2",
+        "blank3": "afterPart3",
+        "blank4": "afterPart4",
+        "blank5": "afterPart5",
+        "blank6": "afterPart7",
+        "blank7": "afterPart8",
+        "blank8": "afterPart9",
+        "blank9": "afterPart11",
+        "blank10": "afterPart12",
+        "blank11": "afterPart13"
+      },
+      "hiddenLetters": {
+        "letter1": {
+          "text": "dar",
+          "x": 15,
+          "y": 20
+        },
+        "letter2": {
+          "text": "bo",
+          "x": 20,
+          "y": 60
+        },
+        "letter3": {
+          "text": "ol",
+          "x": 35,
+          "y": 15
+        },
+        "letter4": {
+          "text": "mi",
+          "x": 45,
+          "y": 25
+        },
+        "letter5": {
+          "text": "os",
+          "x": 55,
+          "y": 30
+        },
+        "letter6": {
+          "text": "al",
+          "x": 25,
+          "y": 50
+        },
+        "letter7": {
+          "text": "rr",
+          "x": 50,
+          "y": 60
+        },
+        "letter8": {
+          "text": "en",
+          "x": 65,
+          "y": 35
+        },
+        "letter9": {
+          "text": "ti",
+          "x": 75,
+          "y": 20
+        },
+        "letter10": {
+          "text": "ba",
+          "x": 70,
+          "y": 70
+        },
+        "letter11": {
+          "text": "fe",
+          "x": 80,
+          "y": 25
+        },
+        "letter12": {
+          "text": "ar",
+          "x": 85,
+          "y": 45
+        }
+      }
+    },
+    "modal": {
+      "title": "Opções para descarregar",
+      "carbonSequestrationSoils": "Sequestro de carbono nos solos",
+      "carbonSequestrationFloodplains": "Sequestro de carbono nas florestas aluviais",
+      "opensInNewTab": "(Abre um novo separador: Zenodo)",
+      "exploreRepository": "Explorar o repositório Wet-Edu",
+      "exploreRelated": "Explorar projetos e recursos relacionados"
+    },
+    "ecosystemLabels": {
+      "tropicalForests": "Florestas tropicais",
+      "temperateForests": "Florestas temperadas",
+      "borealForests": "Florestas boreais",
+      "tropicalSavannas": "Savanas tropicais",
+      "temperateGrasslands": "Pradarias temperadas",
+      "desertsSemiDeserts": "Desertos e semidesertos",
+      "tundra": "Tundra",
+      "wetlands": "Zonas húmidas",
+      "croplands": "Terras de cultivo"
+    },
+    "nextTopic": "Tema seguinte"
+  },
+  "floodplainPage": {
+    "title": "Ambiente vivo da planície aluvial",
+    "intro": {
+      "question": "Consegues notar a diferença entre as ilustrações?",
+      "rainLabel": "Planície aluvial durante uma cheia (estação húmida)",
+      "dryLabel": "Planície aluvial em tempo seco",
+      "description": "Aprende sobre o ambiente vivo da planície aluvial e explora os habitats e a vida selvagem que prosperam nestes ecossistemas únicos.",
+      "accessTeachingMaterials": "Aceder aos materiais didáticos",
+      "openPlatform": "Abrir a plataforma",
+      "opensNewTab": "Abre um novo separador: Zenodo",
+      "exploreRepository": "Explorar o repositório Wet-Edu",
+      "explore": "Explorar"
+    },
+    "page2": {
+      "title": "Planícies aluviais na estação das chuvas"
+    },
+    "page3": {
+      "title": "Planícies aluviais na estação seca"
+    },
+    "page4": {
+      "sliderTitle": "Desliza a barra para ver as diferenças"
+    },
+    "modal": {
+      "title": "Opções para descarregar",
+      "accessTeachingMaterials": "Aceder aos materiais didáticos",
+      "basedOn5E": "Baseado no método de aprendizagem 5E e em investigação científica",
+      "opensInNewTab": "(Abre um novo separador: Zenodo)",
+      "exploreRepository": "Explorar o repositório Wet-Edu",
+      "exploreRelated": "Explorar projetos e recursos relacionados"
+    },
+    "nextTopic": "Tema seguinte"
+  },
+  "mapWetlandPage": {
+    "title": "Mapeia a tua zona húmida",
+    "intro": {
+      "description": "Aprende a mapear zonas húmidas e explora os habitats e os elementos que se conseguem reconhecer vistos de cima.",
+      "accessTeachingMaterials": "Aceder aos materiais didáticos",
+      "openPlatform": "Abrir a plataforma",
+      "opensNewTab": "Abre um novo separador: Zenodo",
+      "exploreRepository": "Explorar o repositório Wet-Edu",
+      "explore": "Explorar"
+    },
+    "challenge": {
+      "title": "Desafio a olho de águia!",
+      "intro": "Lá do alto da planície aluvial, a nossa amiga águia-rabalva vê o rio a serpentear, lagos escondidos, pântanos, florestas, o dique e as povoações. Também consegues encontrá-los? Associa cada elemento à etiqueta certa e dá-lhe cor e vida! Sempre que acertas no sítio certo, a paisagem ganha as suas cores verdadeiras — tal como a águia a vê do céu."
+    },
+    "quizItems": {
+      "WATERCOURSE": "CURSO DE ÁGUA",
+      "SIDE_ARMS": "BRAÇOS SECUNDÁRIOS",
+      "DRAINAGE_CHANNELS": "CANAIS DE DRENAGEM",
+      "FLOODPLAIN_LAKE": "LAGO ALUVIAL",
+      "ISLANDS_MARSH": "ILHAS (PÂNTANO)",
+      "FLOODPLAIN_FOREST": "FLORESTA ALUVIAL",
+      "PASTURE_WITH_ANIMALS": "PASTAGEM COM ANIMAIS",
+      "GRASSLAND": "PRADO",
+      "PROTECTIVE_DIKE": "DIQUE DE PROTEÇÃO",
+      "HUMAN_SETTLEMENT": "POVOAMENTO HUMANO",
+      "AGRICULTURAL_FIELDS": "CAMPOS AGRÍCOLAS"
+    },
+    "quiz": {
+      "letterPlaceholder": "Letra?",
+      "congratulations": "Parabéns!",
+      "successMessage": "Conseguiste mapear todas as características da zona húmida!"
+    },
+    "modal": {
+      "title": "Opções para descarregar",
+      "accessTeachingMaterials": "Aceder aos materiais didáticos",
+      "basedOn5E": "Baseado no método de aprendizagem 5E e em investigação científica",
+      "opensInNewTab": "(Abre um novo separador: Zenodo)",
+      "exploreRepository": "Explorar o repositório Wet-Edu",
+      "exploreRelated": "Explorar projetos e recursos relacionados"
+    },
+    "nextTopic": "Tema seguinte"
+  },
+  "riparianPage": {
+    "title": {
+      "page0": "Explorar o habitat de um ribeiro",
+      "page1": "Uso do solo ao longo dos rios",
+      "page2": "Habitats do ribeiro: rápido, poço e corrente"
+    },
+    "intro": {
+      "description": "Aprende a explorar habitats e descobre os ecossistemas ripícolas e os usos do solo ao longo dos rios.",
+      "accessTeachingMaterials": "Aceder aos materiais didáticos",
+      "openPlatform": "Abrir a plataforma",
+      "opensNewTab": "Abre um novo separador: Zenodo",
+      "exploreRepository": "Explorar o repositório Wet-Edu",
+      "explore": "Explorar"
+    },
+    "page1": {
+      "introText": "Desde tempos antigos, as pessoas usam os rios e as suas margens para muitas atividades: cultivar, construir casas, pescar, viajar e ir buscar água. Este uso do solo mostra como os seres humanos convivem com as zonas ribeirinhas e as vão transformando.",
+      "lookCarefully": "Observa com atenção as duas imagens.",
+      "instruction": "Observa com atenção as duas ilustrações e escolhe as",
+      "landUseActivities": "utilizações do solo",
+      "instructionEnd": "que consegues encontrar.",
+      "quizQuestion": "Na lista abaixo, clica nas atividades que vês nas imagens:",
+      "correct": "Certo",
+      "incorrect": "Errado",
+      "missed": "Em falta"
+    },
+    "page2": {
+      "definitionsIntro": "Lê a explicação de cada termo:",
+      "placeInImage1": "Arrasta cada etiqueta para o sítio certo na imagem 1.",
+      "placeInImage2": "Arrasta cada etiqueta para o sítio certo na imagem 2.",
+      "instruction": "Lê a explicação dos termos",
+      "and": "e",
+      "instructionEnd": "abaixo e, depois, arrasta cada etiqueta para o sítio certo nas duas imagens.",
+      "correct": "Certo:",
+      "labels": {
+        "POOL": "POÇO",
+        "RIFFLE": "RÁPIDO",
+        "RUN": "CORRENTE"
+      },
+      "definitions": {
+        "POOL": "Troço mais fundo e mais lento de um ribeiro, onde a água se junta. Os poços são calmos e dão abrigo aos peixes.",
+        "RIFFLE": "Troço pouco fundo e de corrente rápida, com pequenas ondas e pedras à vista. Os rápidos parecem agitados e borbulhantes, são ricos em oxigénio e são um habitat ideal para insetos e peixes.",
+        "RUN": "Troço liso e de profundidade moderada, em que a água corre de forma estável entre um rápido e um poço. As correntes recebem muita luz solar, o que ajuda as algas a crescer. Os insetos alimentam-se dessas algas, por isso as correntes são bons locais de alimentação para os peixes dos poços e dos rápidos."
+      },
+      "checkAnswers": "Verificar respostas"
+    },
+    "quizOptions": {
+      "human-settlements": "Povoamentos humanos",
+      "roads-bridges": "Estradas e pontes",
+      "flood-protection": "Estruturas de proteção contra cheias (diques, motas e pontes)",
+      "dams": "Barragens e energia hidroelétrica",
+      "pastures": "Pastagens e zonas de pastoreio",
+      "irrigation": "Canais e sistemas de rega",
+      "factory": "Fábrica ou indústria",
+      "mining": "Extração de areia e gravilha",
+      "cycling": "Ciclismo",
+      "riparian-vegetation": "Vegetação ripícola (árvores e arbustos nas margens)",
+      "floodplains": "Planícies aluviais e zonas húmidas",
+      "agriculture": "Agricultura",
+      "recreation": "Lazer (campismo, natação, canoagem, etc.)"
+    },
+    "modal": {
+      "title": "Opções para descarregar",
+      "accessTeachingMaterials": "Aceder aos materiais didáticos",
+      "basedOn5E": "Baseado no método de aprendizagem 5E e em investigação científica",
+      "opensInNewTab": "(Abre um novo separador: Zenodo)",
+      "exploreRepository": "Explorar o repositório Wet-Edu",
+      "exploreRelated": "Explorar projetos e recursos relacionados"
+    }
+  },
+  "floodControlPage": {
+    "title": {
+      "page0": "As planícies aluviais são como uma esponja",
+      "page1": "Controlo de cheias — as planícies aluviais como uma esponja"
+    },
+    "intro": {
+      "description": "Aprende como as planícies aluviais controlam as cheias e descobre de que forma funcionam como esponjas naturais, que absorvem e guardam água.",
+      "accessTeachingMaterials": "Aceder aos materiais didáticos",
+      "openPlatform": "Abrir a plataforma",
+      "opensNewTab": "Abre um novo separador: Zenodo",
+      "exploreRepository": "Explorar o repositório Wet-Edu",
+      "explore": "Explorar"
+    },
+    "page1": {
+      "instruction": "Passa o cursor sobre diferentes zonas das imagens para revelares factos úteis.",
+      "didYouKnow": "Sabias que?",
+      "hoverAreas": {
+        "left": {
+          "willows-banks": "Os salgueiros estabilizam as margens e aumentam a porosidade do solo graças a sistemas de raízes extensos.",
+          "reed-vegetation": "A vegetação densa de caniço abranda o caudal, retém sedimentos e melhora a qualidade da água.",
+          "native-grasses": "As gramíneas autóctones melhoram a porosidade do solo e a infiltração da água.",
+          "leaf-litter": "A manta morta no chão da floresta retém a humidade e reduz o escoamento superficial.",
+          "deep-rooted-trees": "Árvores e arbustos de raízes profundas estabilizam melhor as margens do que gramíneas de raízes superficiais."
+        },
+        "right": {
+          "natural-filtration": "O rio está apertado pelos diques, como num espartilho. Não pode espalhar-se nem chegar à planície aluvial, por isso a água da cheia sobe depressa.",
+          "ecosystem-benefits": "Sem plantas nas margens, nada abranda o escoamento nem absorve a água. O solo fica fendido e compactado — a água não consegue infiltrar-se.",
+          "groundwater-recharge": "Sem plantas ao longo das margens, o escoamento é mais rápido, entram mais sedimentos e nutrientes no rio e a qualidade da água piora."
+        }
+      },
+      "didYouKnowContent": {
+        "left": {
+          "title": "Sabias que?",
+          "items": [
+            "Os solos das planícies aluviais armazenam 3 000–4 000 m³ de água por hectare",
+            "Os meandros aumentam o tempo de retenção em 30–50%",
+            "A vegetação da planície aluvial guarda 30–40% da capacidade total de retenção",
+            "Uma planície aluvial natural absorve a água da cheia durante 20–30 dias",
+            "Recarga das águas subterrâneas: 500–1 000 m³ por hectare e por ano"
+          ]
+        },
+        "right": {
+          "title": "Sabias que?",
+          "items": [
+            "A canalização reduz a retenção em 60–80%",
+            "A perda de vegetação diminui a capacidade em 40–50%",
+            "A compactação do solo reduz o armazenamento em 30–40%",
+            "Uma planície aluvial degradada retém apenas 1 000–2 000 m³ por hectare"
+          ]
+        }
+      }
+    },
+    "page2": {
+      "activityTitle": "Atividade 1",
+      "instruction": "Consegues encontrar os superpoderes que faltam à planície aluvial? Associa os números das descrições à planície saudável (à esquerda) e à planície degradada (à direita).",
+      "naturalFloodplain": "Planície aluvial natural:",
+      "degradedFloodplain": "Planície aluvial degradada:",
+      "descriptions": {
+        "left": [
+          "Um rio com meandros corre em curvas suaves, espalha a água pela planície aluvial, abranda o caudal e alimenta a terra.",
+          "As plantas nas margens abrandam o escoamento, retêm sedimentos e absorvem nutrientes em excesso, ajudando a manter a água limpa.",
+          "Os lagos da planície aluvial e os lagos em ferradura guardam o excesso de água das cheias, sustentam uma grande biodiversidade e ajudam a recarregar as águas subterrâneas."
+        ],
+        "right": [
+          "Com chuva intensa, as cheias podem crescer, romper diques e ameaçar as povoações próximas.",
+          "Num rio retificado e canalizado, o caudal mais rápido provoca erosão e o aprofundamento do leito, o que seca as planícies aluviais vizinhas.",
+          "Sem plantas nas margens, não há nada que abrande o escoamento ou absorva a água."
+        ]
+      },
+      "correct": "Certo",
+      "incorrect": "Errado",
+      "correctLabel": "Certo:"
+    },
+    "page3": {
+      "title": "Desafio: completa a frase",
+      "intro1": "As planícies aluviais são as zonas de amortecimento da natureza!",
+      "intro2": "Como é que a planície aluvial ajuda quando chove muito?",
+      "intro3": "O que acontece à água da cheia quando o rio tem espaço para se espalhar?",
+      "completeSentence": "COMPLETA A FRASE:",
+      "sentence1": "As planícies aluviais funcionam como uma",
+      "sentence1End": "natural para reter a água das cheias",
+      "sentence2": "e reduzir o risco de",
+      "sentence2End": ".",
+      "placeholder1": "e_____a",
+      "placeholder2": "i_______o",
+      "correctAnswers": {
+        "answer1": "esponja",
+        "answer2": "inundação"
+      },
+      "feedback": {
+        "correctSponge": "Certo: esponja",
+        "incorrectSponge": "Errado (Resposta: esponja)",
+        "correctFlooding": "Certo: inundação",
+        "incorrectFlooding": "Errado (Resposta: inundação)"
+      },
+      "checkAnswers": "Verificar respostas"
+    },
+    "modal": {
+      "title": "Opções para descarregar",
+      "accessTeachingMaterials": "Aceder aos materiais didáticos",
+      "basedOn5E": "Baseado no método de aprendizagem 5E e em investigação científica",
+      "opensInNewTab": "(Abre um novo separador: Zenodo)",
+      "exploreRepository": "Explorar o repositório Wet-Edu",
+      "exploreRelated": "Explorar projetos e recursos relacionados"
+    },
+    "nextTopic": "Tema seguinte"
+  },
+  "peopleAquaticPage": {
+    "title": "As pessoas e os ecossistemas aquáticos",
+    "subtitle": {
+      "page1": "A. Planícies aluviais naturais",
+      "page2": "B. Planícies aluviais usadas e alteradas",
+      "page3": "C. Restauro das planícies aluviais como solução baseada na natureza"
+    },
+    "intro": {
+      "description": "Explora a forma como as pessoas dependem das planícies aluviais e dos ecossistemas aquáticos, e descobre caminhos para recuperar os seus benefícios para as comunidades e para a natureza.",
+      "openPlatform": "Abrir a plataforma",
+      "explore": "Explorar"
+    },
+    "activity1": {
+      "title": "Atividade 1",
+      "description": "Olha com atenção: foi assim que a ação humana transformou o Danúbio e as suas planícies aluviais. Diques, agricultura, navegação e outras pressões mudaram a paisagem.",
+      "question": "Ajudas-me a associar cada etiqueta de pressão ao sítio certo na imagem?",
+      "instruction": "As pessoas cortaram florestas, transformaram as planícies aluviais em pastagens e campos de cultivo e construíram aldeias e, mais tarde, cidades junto às margens do Danúbio. Para se protegerem das cheias, ergueram diques. O Danúbio foi também adaptado à navegação e à produção de energia hidroelétrica. Com isso, o rio perdeu muitas das suas características naturais: o equilíbrio dos sedimentos no leito foi perturbado e a ligação entre o canal do rio e as planícies aluviais ficou, em grande parte, cortada. Restaram apenas alguns vestígios da planície original, e muitos animais e plantas típicos desapareceram."
+    },
+    "activity2": {
+      "title": "Atividade 2",
+      "description": "Para resolver problemas da sociedade com esta solução baseada na natureza, podes agora explorar medidas de restauro adequadas: cada imagem mostra uma forma de as pessoas e a natureza trabalharem em conjunto.",
+      "question": "Em baixo encontras uma lista com seis medidas. Consegues associar o número de cada medida à imagem que a mostra?",
+      "instruction": "Aos poucos, partes da planície aluvial do Danúbio estão a ser de novo ligadas ao rio. Reabrem-se braços secundários antigos, restauram-se florestas e zonas húmidas e, sempre que possível, volta a permitir-se a inundação natural. Estas medidas recuperam habitats para peixes, aves e plantas e, ao mesmo tempo, ajudam as pessoas: armazenam a água das cheias, melhoram a qualidade da água, disponibilizam água nas secas e oferecem espaço para o lazer. Estas medidas de restauro chamam-se soluções baseadas na natureza."
+    },
+    "activity3": {
+      "title": "Atividade 3",
+      "description": "Estes gráficos polares mostram como os serviços dos ecossistemas do Danúbio mudam em três cenários: planícies aluviais naturais, planícies alteradas pelas pressões humanas e planícies restauradas com soluções baseadas na natureza. Consegues perceber porque é que os serviços parecem tão diferentes?",
+      "column1": {
+        "title": "Planície aluvial natural original",
+        "question": "Neste gráfico polar, porque é que quase todos os serviços dos ecossistemas são muito elevados e a agricultura é baixa?",
+        "options": {
+          "A": "Porque o solo da planície aluvial era demasiado pobre e ali não crescia nada.",
+          "B": "Porque a agricultura estava proibida pelos governantes da região do Danúbio nessa época.",
+          "C": "Porque a planície aluvial ainda era natural e oferecia muitos benefícios a pessoas e animais, mas não era possível cultivar em terra inundada."
+        }
+      },
+      "column2": {
+        "title": "Planície aluvial alterada",
+        "question": "Porque é que, neste estado, a produção agrícola é tão elevada e a maioria dos outros serviços é baixa?",
+        "options": {
+          "A": "Porque as florestas naturais e as zonas húmidas do Danúbio se expandiram, aumentando ao mesmo tempo a agricultura e a produção de madeira.",
+          "B": "Porque os diques desligaram a planície aluvial do rio, protegendo a agricultura das cheias, mas destruindo muitos habitats naturais e os seus benefícios.",
+          "C": "Porque ninguém vivia perto do Danúbio, por isso só se usavam alguns serviços."
+        }
+      },
+      "column3": {
+        "title": "Planície aluvial restaurada",
+        "question": "Porque é que os serviços dos ecossistemas estão mais equilibrados neste gráfico polar do que nos outros dois?",
+        "options": {
+          "A": "Porque as soluções baseadas na natureza restauram braços secundários, zonas húmidas e florestas, o que devolve vários benefícios à natureza e às pessoas.",
+          "B": "Porque as pessoas deixaram o rio inundar naturalmente e removeram todas as pressões.",
+          "C": "Porque o Danúbio foi separado das suas planícies aluviais por diques."
+        }
+      },
+      "correctAnswer": "Resposta certa:"
+    },
+    "pressureLabels": {
+      "cutting-meanders": {
+        "label": "Cortar meandros",
+        "description": "Retificar o rio (torná-lo mais curto e mais direito, em vez de o deixar serpentear)"
+      },
+      "building-dikes": {
+        "label": "Construir diques",
+        "description": "Diques de proteção contra cheias (aterros elevados ao longo do rio que mantêm a água no canal principal e impedem que chegue à planície aluvial)"
+      },
+      "channellizing-rivers": {
+        "label": "Canalizar rios",
+        "description": "Canalizar o rio (proteger as margens dos rios retificados contra a erosão, cobrindo-as com pedra ou construindo esporões [pequenas barreiras de pedra transversais], para o rio deixar de poder mudar o leito)"
+      },
+      "draining-floodplains": {
+        "label": "Drenar planícies aluviais",
+        "description": "Secar zonas húmidas (retirar a água para a terra poder ser usada como pastagem, campo de cultivo ou povoamento)"
+      },
+      "urbanization": {
+        "label": "Urbanização",
+        "description": "Construir povoamentos, estradas e cidades, com descarga de águas residuais no rio."
+      },
+      "agriculture-pesticides": {
+        "label": "Agricultura com pesticidas, inseticidas, etc.",
+        "description": "Aplicação de produtos químicos na agricultura contra ervas daninhas e insetos"
+      },
+      "cutting-forests": {
+        "label": "Cortar florestas",
+        "description": "Desflorestação (remover árvores de grandes áreas)"
+      },
+      "industrialization": {
+        "label": "Industrialização",
+        "description": "Construir fábricas e indústrias, muitas vezes com poluição do ar, do solo ou da água"
+      },
+      "dams-hydroelectric": {
+        "label": "Barragens, centrais hidroelétricas, etc.",
+        "description": "Construção de barreiras no rio (estruturas transversais de betão que impedem a água, os sedimentos e os peixes de circular livremente)"
+      },
+      "invasive-species": {
+        "label": "Espécies invasoras",
+        "description": "Espécies vindas de fora (plantas ou animais de outros continentes que se espalham em massa e causam problemas por dominarem o meio)"
+      },
+      "navigation": {
+        "label": "Navegação",
+        "description": "Navios e canais (aprofundar e regular os rios para os grandes navios poderem circular)"
+      },
+      "climate-change": {
+        "label": "Alterações climáticas",
+        "description": "Aquecimento global (condições meteorológicas mais extremas causadas pelos seres humanos)"
+      }
+    },
+    "restorationMeasures": {
+      "restoration-sidearms": {
+        "label": "Restauro dos braços secundários",
+        "description": "Reabrir antigos braços do rio para a água voltar a correr ali, criando vários habitats para peixes, aves e plantas."
+      },
+      "dike-relocation": {
+        "label": "Recuo dos diques para dar mais espaço",
+        "description": "Afastar os diques do rio para dar mais espaço ao rio e às florestas aluviais, que podem reter a água das cheias."
+      },
+      "buffer-strips": {
+        "label": "Faixas-tampão",
+        "description": "Restaurar faixas estreitas de floresta entre os campos agrícolas e os rios, para filtrarem nutrientes e protegerem a água da poluição."
+      },
+      "fish-ramps": {
+        "label": "Rampas para peixes ou remover barreiras",
+        "description": "Ajudar os peixes a migrar, removendo barreiras ou transformando-as em rampas de pedra, para voltarem a subir o rio."
+      },
+      "bypass-channels": {
+        "label": "Canais de contorno",
+        "description": "Criar canais laterais artificiais à volta das barreiras, com declives suaves, por onde peixes e outros animais possam passar ou até viver."
+      },
+      "native-species": {
+        "label": "Apoiar espécies nativas",
+        "description": "Restaurar as condições naturais do habitat para apoiar plantas e animais nativos e dificultar a expansão das espécies invasoras."
+      }
+    },
+    "ui": {
+      "results": "Resultados",
+      "correct": "Certo",
+      "incorrect": "Errado",
+      "correctTooltip": "Certo!",
+      "incorrectTooltip": "Errado",
+      "clickToRemove": "Clica para remover e devolver à lista",
+      "checkAnswers": "Verificar respostas",
+      "tryAgain": "Tentar outra vez"
+    },
+    "modal": {
+      "title": "Opções para descarregar",
+      "accessTeachingMaterials": "Aceder aos materiais didáticos",
+      "basedOn5E": "Baseado no método de aprendizagem 5E e em investigação científica",
+      "opensInNewTab": "(Abre um novo separador: Zenodo)",
+      "exploreRepository": "Explorar o repositório Wet-Edu",
+      "exploreRelated": "Explorar projetos e recursos relacionados"
+    }
+  },
+  "artPage": {
+    "title": "As planícies aluviais como fontes de inspiração",
+    "intro": {
+      "description": "Descobre como as planícies aluviais inspiram histórias, ofícios e criatividade. Explora a arte feita com materiais da natureza antes de construíres as tuas próprias obras.",
+      "accessTeachingMaterials": "Aceder aos materiais didáticos",
+      "openPlatform": "Abrir a plataforma",
+      "opensNewTab": "Abre um novo separador: Zenodo",
+      "exploreRepository": "Explorar o repositório Wet-Edu",
+      "explore": "Explorar"
+    },
+    "instruction": {
+      "intro1": "Os rios e as suas planícies aluviais abrigam inúmeros animais e plantas e são também paisagens vivas, cheias de histórias que inspiram as pessoas há séculos. Desde tecer cestos com ramos de salgueiro até criar canções, lendas e desenhos, as planícies aluviais ligam a natureza à cultura.",
+      "intro2": "Agora é a tua vez: diverte-te a usar elementos naturais para criares as tuas imagens e histórias. Junto ao rio, deixa que as cores, as formas e os sons te inspirem e descobre a alegria de construíres a tua própria história a partir da planície aluvial.",
+      "instruction": "Imagina que estás na natureza a apanhar folhas, ramos ou penas para criares as tuas próprias personagens. Ajudas estes contornos a ganharem vida? Arrasta os elementos naturais para as formas até ficarem cheias de volume e cor.",
+      "clickToPlace": "Clica na imagem no sítio onde este elemento deve ficar",
+      "page3": {
+        "text1": "Faltam algumas partes da paisagem.",
+        "text2": "Arrasta as figuras que criaste para os sítios certos, para completares a cena da planície aluvial.",
+        "trySnailFirst": "Experimenta colocar primeiro o caracol"
+      }
+    },
+    "nextTopic": "Tema seguinte",
+    "modal": {
+      "title": "Opções para descarregar",
+      "accessTeachingMaterials": "Aceder aos materiais didáticos",
+      "basedOn5E": "Baseado no método de aprendizagem 5E e em investigação científica",
+      "opensInNewTab": "(Abre um novo separador: Zenodo)",
+      "exploreRepository": "Explorar o repositório Wet-Edu",
+      "exploreRelated": "Explorar projetos e recursos relacionados"
+    }
+  },
+  "aestheticsPage": {
+    "title": {
+      "page0": "A estética da planície aluvial e as suas funções",
+      "page1": "As dádivas do Danúbio e das suas planícies aluviais",
+      "page2": "Descobre os serviços escondidos da planície aluvial!"
+    },
+    "intro": {
+      "description": "Aprende sobre estética e descobre os serviços escondidos e os valores culturais que as planícies aluviais oferecem.",
+      "accessTeachingMaterials": "Aceder aos materiais didáticos",
+      "openPlatform": "Abrir a plataforma",
+      "opensNewTab": "Abre um novo separador: Zenodo",
+      "exploreRepository": "Explorar o repositório Wet-Edu",
+      "explore": "Explorar"
+    },
+    "page1": {
+      "description": "As planícies aluviais e as zonas húmidas do Danúbio dão-nos muitos benefícios, chamados serviços dos ecossistemas. Têm formas diferentes:",
+      "provisioningServices": "Serviços de provisão",
+      "provisioningDescription": "recursos que podemos usar diretamente, como peixe, água limpa ou madeira.",
+      "regulatingServices": "Serviços de regulação",
+      "regulatingDescription": "processos que mantêm a natureza em equilíbrio, como reduzir cheias, limpar a água ou armazenar carbono.",
+      "culturalServices": "Serviços culturais",
+      "culturalDescription": "benefícios que enriquecem a nossa vida, como o lazer, a aprendizagem e as tradições culturais.",
+      "activityQuestion": "Consegues organizar os serviços da natureza em grupos?",
+      "activityInstruction": "Arrasta cada ícone para a caixa com a etiqueta correspondente, à direita.",
+      "results": "Resultados",
+      "correct": "Certo",
+      "incorrect": "Errado",
+      "correctTooltip": "Certo!",
+      "incorrectTooltip": "Errado",
+      "clickToRemove": "Clica para remover"
+    },
+    "page2": {
+      "instruction": "A planície aluvial do Danúbio está cheia de tesouros escondidos — mas alguns são difíceis de ver!\n\nUsa a lupa para explorares a paisagem e encontrares os ícones dos serviços dos ecossistemas.\nQuando passas a lupa sobre um, ele desaparece da imagem e aparece na etiqueta correspondente, na margem da ilustração.\n\nJuntos, estes serviços mostram como a natureza sustenta a nossa vida todos os dias."
+    },
+    "ecosystemServices": {
+      "tourism": "Turismo",
+      "recreation": "Lazer e pesca",
+      "landscape": "Beleza da paisagem",
+      "climate": "Regulação do clima",
+      "carbon": "Sequestro de carbono",
+      "nutrient": "Retenção de nutrientes",
+      "flood": "Regulação de cheias",
+      "habitat": "Disponibilização de habitat",
+      "water": "Águas superficiais e subterrâneas",
+      "fish": "Peixe",
+      "agriculture": "Agricultura",
+      "timber": "Madeira"
+    },
+    "modal": {
+      "title": "Opções para descarregar",
+      "accessTeachingMaterials": "Aceder aos materiais didáticos",
+      "basedOn5E": "Baseado no método de aprendizagem 5E e em investigação científica",
+      "opensInNewTab": "(Abre um novo separador: Zenodo)",
+      "exploreRepository": "Explorar o repositório Wet-Edu",
+      "exploreRelated": "Explorar projetos e recursos relacionados"
+    },
+    "nextTopic": "Tema seguinte"
+  },
+  "treatmentWetlandsPage": {
+    "title": {
+      "main": "Zonas húmidas de tratamento",
+      "page1": "O filtro final da natureza — a zona húmida de tratamento",
+      "page2": "Camada a camada — a equipa de limpeza da natureza",
+      "page3": "Vamos construir o filtro da natureza — zona húmida de fluxo vertical",
+      "page4": "Pequenos limpadores, grande efeito!"
+    },
+    "intro": {
+      "description": "Aprende sobre zonas húmidas de tratamento e descobre como as zonas húmidas construídas filtram e limpam as águas residuais de forma natural.",
+      "accessTeachingMaterials": "Aceder aos materiais didáticos",
+      "openPlatform": "Abrir a plataforma",
+      "opensNewTab": "Abre um novo separador: Zenodo",
+      "exploreRepository": "Explorar o repositório Wet-Edu",
+      "explore": "Explorar"
+    },
+    "characters": {
+      "rocky": {
+        "name": "Rocky, o Drenador",
+        "label": "ROCKY, O DRENADOR",
+        "tooltip": {
+          "first": "Sou o Rocky, o Drenador! Recolho a água já limpa e deixo-a sair em segurança para o rio. Mantenho o fundo aberto e cheio de ar, para o sistema todo poder respirar.",
+          "second": "Função: recolhe a água limpa, garante o arejamento a partir de baixo e conduz o fluxo até à saída."
+        }
+      },
+      "reeda": {
+        "name": "Reeda, a Guardiã do Fluxo",
+        "label": "REEDA, A GUARDIÃ DO FLUXO",
+        "tooltip": {
+          "first": "Sou a Reeda, a Guardiã do Fluxo! As minhas raízes mantêm o filtro aberto, para a água passar com facilidade. Protejo a zona húmida do calor e do frio, trago um pouco de oxigénio e dou aos micróbios um bom sítio para viverem.",
+          "second": "Função: o crescimento das raízes mantém a condutividade hidráulica do filtro. As raízes isolam do calor (verão) e do frio (inverno), abrandam a entrada de água, apoiam os micróbios e absorvem alguns nutrientes."
+        }
+      },
+      "gravelia": {
+        "name": "Gravelia, a Distribuidora",
+        "label": "GRAVELIA, A DISTRIBUIDORA",
+        "tooltip": {
+          "first": "Olá! Sou a Gravelia, a Distribuidora! Impeço as partículas finas de entupirem o fundo e espalho a água de forma uniforme. Mantenho o equilíbrio entre a Sandy, por cima, e o Rocky, por baixo.",
+          "second": "Função: distribui a água de forma uniforme, evita a colmatação e protege a zona de drenagem por baixo."
+        }
+      },
+      "sandy": {
+        "name": "Sandy, a Purificadora",
+        "label": "SANDY, A PURIFICADORA",
+        "tooltip": {
+          "first": "Sou a Sandy, a Purificadora! Milhões de micróbios vivem entre os meus grãos: comem os resíduos e transformam o azoto e a matéria orgânica em formas inofensivas. Aqui, sou eu que faço a maior parte do verdadeiro trabalho de limpeza!",
+          "second": "Função: acolhe biofilmes microbianos que fazem a maior parte da limpeza biológica (nitrificação, remoção de matéria orgânica e alguma fixação de fósforo). A textura fina abranda a água e aumenta o tempo de contacto, o que melhora a limpeza.",
+          "highlightText": "fazem a maior parte da limpeza biológica"
+        }
+      }
+    },
+    "layerSlots": {
+      "plant": "Camada de plantas",
+      "filter": "Camada filtrante",
+      "intermediate": "Camada intermédia",
+      "drainage": "Camada de drenagem"
+    },
+    "page2": {
+      "instruction": "Conhece as personagens que representam as camadas de uma zona húmida de tratamento: a Reeda, a Sandy, a Gravelia e o Rocky.\n\nArrasta cada ajudante para o recipiente da zona húmida e constrói as camadas de baixo para cima.",
+      "successMessage": "Muito bem! Construíste a zona húmida de tratamento na ordem certa.",
+      "errorMessage": "{{name}} pertence a outra camada. Tenta outro sítio!"
+    },
+    "page3": {
+      "instruction": "Deita os materiais dos baldes na ordem certa para construíres a tua zona húmida de tratamento vertical: primeiro as pedras, depois a gravilha, a areia e, por fim, planta os caniços por cima.\n\nVê como a tua zona húmida fica pronta para limpar a água de forma natural!",
+      "dropBucket": "Larga o balde aqui!"
+    },
+    "page4": {
+      "intro": "Agora que a zona húmida está construída, vamos conhecer os trabalhadores escondidos: os micróbios minúsculos que fazem a maior parte da limpeza.",
+      "conclusion": "Graças a milhões de pequenos ajudantes, como o Nino, a Dina, o Phos e o Bacto, a água sai da zona húmida de tratamento fresca e limpa — pronta para voltar ao Danubius e recomeçar a viagem!",
+      "hoverZones": {
+        "zone1": "Transformo o amónio em nitrato quando há oxigénio!",
+        "zone2": "Trabalho onde não há oxigénio: transformo o nitrato em azoto gasoso!",
+        "zone3": "Agarro o fósforo e seguro-o bem na gravilha!",
+        "zone4": "Agarro o fósforo e seguro-o bem na gravilha!"
+      }
+    },
+    "modal": {
+      "title": "Opções para descarregar",
+      "accessTeachingMaterials": "Aceder aos materiais didáticos",
+      "basedOn5E": "Baseado no método de aprendizagem 5E e em investigação científica",
+      "opensInNewTab": "(Abre um novo separador: Zenodo)",
+      "exploreRepository": "Explorar o repositório Wet-Edu",
+      "exploreRelated": "Explorar projetos e recursos relacionados"
+    },
+    "nextTopic": "Tema seguinte"
+  },
+  "selfPurificationPage": {
+    "title": {
+      "main": "Função de autodepuração",
+      "page1": "Entrada de azoto nos rios",
+      "page2": "Retenção de azoto pelos rios",
+      "page3": "Retenção adicional de azoto pelas planícies aluviais",
+      "page4": "Entrada de fósforo nos rios",
+      "page5": "Retenção de fósforo pelos rios",
+      "page6": "Retenção adicional de fósforo pelas planícies aluviais"
+    },
+    "intro": {
+      "description": "Aprende sobre a autodepuração e descobre como os rios e as planícies aluviais filtram e limpam a água de forma natural.",
+      "accessTeachingMaterials": "Aceder aos materiais didáticos",
+      "openPlatform": "Abrir a plataforma",
+      "opensNewTab": "Abre um novo separador: Zenodo",
+      "exploreRepository": "Explorar o repositório Wet-Edu",
+      "explore": "Explorar"
+    },
+    "hoverAreas": {
+      "nutrients1": {
+        "area1": "Poluição que vem de muitos sítios dispersos, como <span style=\"color: #1C00B8;\">campos agrícolas, estradas ou povoações</span>, e que a chuva ou o escoamento levam para os rios.",
+        "area2": "Poluição que vem de um único sítio identificável, como um <span style=\"color: #1C00B8;\">tubo de uma fábrica ou de uma estação de tratamento de águas residuais</span>.",
+        "area3": "<span style=\"color: #1C00B8;\">Fertilizantes e estrume</span> dissolvem-se na água da chuva e atravessam o solo, ou os campos, até aos rios. Esta é a principal fonte de poluição difusa por azoto.",
+        "area4": "A água da chuva transporta compostos azotados de <span style=\"color: #1C00B8;\">ruas, veículos e espaços verdes urbanos</span> para os coletores e para os rios.",
+        "area5": "<span style=\"color: #1C00B8;\">A água tratada ainda contém algum azoto</span>, sob a forma de compostos que chegam aos rios pelos tubos de saída. Em alguns países, as estações modernas removem a maior parte do azoto de forma eficiente; noutros, o tratamento é menos avançado — ou nem sequer existe.",
+        "area6": "<span style=\"color: #1C00B8;\">Algumas fábricas</span> libertam águas residuais ricas em azoto, da transformação de alimentos, de produtos químicos ou de outras atividades industriais. Em geral estão reguladas, mas continuam a ser importantes à escala local."
+      },
+      "nutrients2": {
+        "area1": "O azoto particulado deposita-se nos sedimentos. As partículas de azoto orgânico <span style=\"color: #1C00B8;\">afundam-se</span> e ficam assim ao alcance dos micróbios que vivem entre os grãos de areia — zonas calmas de depuração.",
+        "area2": "Nutrientes → biomassa (temporária). As algas e as plantas aquáticas <span style=\"color: #1C00B8;\">absorvem nitrato e amónio</span>; o azoto fica armazenado nos seus tecidos até se decomporem.",
+        "area3": "<span style=\"color: #1C00B8;\">Amónio → nitrato (precisa de oxigénio)</span>. Micróbios minúsculos, nos sedimentos ricos em oxigénio, convertem o amónio em nitrato — o primeiro passo da depuração.",
+        "area4": "<span style=\"color: #1C00B8;\">Nitrato → azoto gasoso (sem oxigénio)</span>. Bactérias em zonas com pouco oxigénio transformam o nitrato em azoto gasoso — o processo-chave da perda de azoto."
+      },
+      "nutrients3": {
+        "area1": "<span style=\"color: #1C00B8;\">O azoto ligado a partículas deposita-se.</span> Durante as cheias, as partículas em suspensão com azoto ficam retidas e depositam-se à superfície da planície aluvial.",
+        "area2": "<span style=\"color: #1C00B8;\">Nutrientes → biomassa (temporária).</span> As plantas da planície aluvial absorvem azoto durante a época de crescimento e armazenam-no na madeira e nas folhas.",
+        "area3": "<span style=\"color: #1C00B8;\">Nitrato → azoto gasoso (sem oxigénio).</span> Nos solos inundados, os micróbios respiram sem oxigénio e transformam o nitrato em azoto gasoso — uma remoção permanente de azoto."
+      },
+      "nutrients4": {
+        "area1": "Poluição que vem de muitos sítios dispersos, como <span style=\"color: #CE7C0A;\">terras agrícolas, caminhos de terra ou povoações</span>.",
+        "area2": "Poluição que vem de uma fonte clara, como um tubo de uma estação de tratamento de águas residuais ou de uma fábrica.",
+        "area3": "O fósforo <span style=\"color: #CE7C0A;\">ligado a partículas de solo</span> é arrastado para os rios com a chuva ou as cheias.",
+        "area4": "O fósforo dos <span style=\"color: #CE7C0A;\">fertilizantes</span> dissolve-se na água e chega lentamente aos rios através do solo ou do escoamento superficial. É uma fonte difusa mais pequena, mas constante.",
+        "area5": "A água da chuva transporta <span style=\"color: #CE7C0A;\">poeiras, detergentes e partículas de resíduos ricas em</span> fósforo para os coletores e para os rios.",
+        "area6": "<span style=\"color: #CE7C0A;\">Mesmo depois do tratamento, parte do</span> fósforo permanece na água descarregada. Muitos países modernizaram as suas estações, mas outros ainda não têm sistemas eficientes — ou não têm tratamento de águas residuais nenhum.",
+        "area7": "Certas fábricas libertam águas residuais com fósforo, provenientes de <span style=\"color: #CE7C0A;\">atividades de limpeza, transformação ou produção</span>. Em geral estão reguladas, mas continuam a ser relevantes nalgumas zonas."
+      },
+      "nutrients5": {
+        "area1": "<span style=\"color: #CE7C0A;\">O fosfato dissolvido liga-se a minerais</span> como o ferro, o alumínio ou a cal. Quando há oxigénio, o fósforo permanece ligado; se o oxigénio falta, pode ser libertado de novo para a água.",
+        "area2": "<span style=\"color: #CE7C0A;\">Algas, plantas aquáticas e biofilmes absorvem fósforo</span> e usam-no para crescer. Esta retenção é temporária: quando os organismos morrem ou se decompõem, o fósforo volta à água.",
+        "area3": "O fósforo ligado a partículas de solo e de matéria orgânica afunda-se até ao leito do rio. Isto acontece sobretudo em zonas calmas ou onde o caudal é lento, formando um armazenamento temporário de fósforo no sedimento."
+      },
+      "nutrients6": {
+        "area1": "Quando a água da cheia se espalha pelo terreno, abranda e larga partículas em suspensão ricas em fósforo. É uma das formas mais eficazes de as planícies aluviais reterem e armazenarem fósforo.",
+        "area2": "As plantas da planície aluvial absorvem fósforo à medida que crescem e armazenam-no nas folhas e nas raízes. Esta retenção é temporária, mas parte do fósforo fica mais tempo na manta morta e no húmus, depois de as plantas morrerem.",
+        "area3": "O fósforo dissolvido liga-se a compostos de ferro, alumínio ou cálcio no solo. Assim, o fósforo fica retido — a menos que o oxigénio se esgote, caso em que pode ser libertado de novo."
+      }
+    },
+    "quizModal": {
+      "content": "<p style=\"margin: 0;\">Cerca de <span style=\"color: #619F6A;\">40% do fósforo</span> libertado na bacia do Danúbio nunca chega à foz: deposita-se e fica retido em <span style=\"color: #619F6A;\">albufeiras e planícies aluviais</span> ao longo do percurso.</p>"
+    },
+    "didYouKnow": {
+      "nitrogenRivers": {
+        "title": "Sabes quanto azoto os rios retêm?",
+        "content": "<p style=\"margin-bottom: 16px;\"><span style=\"color: #619F6A;\">Todos os anos, os rios das zonas de planície aluvial retêm naturalmente cerca de 25 000 toneladas de azoto (cerca de 5% das emissões totais)</span> — a mesma quantidade de azoto que cerca de 5,5 milhões de pessoas excretam num ano! É aproximadamente a população da Eslováquia.</p><p style=\"margin-bottom: 16px;\"><span style=\"color: #619F6A;\">Em toda a bacia do Danúbio, os rios retiram ainda mais: cerca de 30%</span> do azoto que entra no sistema fluvial fica retido durante o transporte no rio, sobretudo por <span style=\"color: #619F6A;\">desnitrificação</span>.</p><p style=\"margin: 0;\"><span style=\"color: #619F6A;\">Isto mostra o poder de limpeza dos rios, ainda antes de a água chegar às planícies aluviais.</span></p>"
+      },
+      "nitrogenFloodplains": {
+        "title": "Sabes quanto azoto retêm as planícies aluviais do Danúbio?",
+        "content": "<p style=\"margin: 0;\">As <span style=\"color: #619F6A;\">planícies aluviais ainda ativas</span> da bacia do Danúbio dão um passo extra de limpeza e retêm cerca de <span style=\"color: #619F6A;\">7 700 toneladas de azoto por ano</span> — tanto como o que <span style=\"color: #619F6A;\">1,6 milhões de pessoas</span> (a população de Belgrado) excretam num ano.</p>"
+      }
+    },
+    "modal": {
+      "title": "Opções para descarregar",
+      "accessTeachingMaterials": "Aceder aos materiais didáticos",
+      "basedOn5E": "Baseado no método de aprendizagem 5E e em investigação científica",
+      "opensInNewTab": "(Abre um novo separador: Zenodo)",
+      "exploreRepository": "Explorar o repositório Wet-Edu",
+      "exploreRelated": "Explorar projetos e recursos relacionados"
+    },
+    "nextTopic": "Tema seguinte"
+  },
+  "termsOfUse": {
+    "title": "Termos de utilização",
+    "section1": {
+      "title": "1. Introdução",
+      "p1": "O Restore4Life (Restoration of wetland complexes as life supporting systems in the Danube Basin), adiante designado «o Projeto», é um projeto de 48 meses que responde ao tópico HORIZON-MISS-2022-OCEAN-01.",
+      "p2": "A «PLANÍCIES ALUVIAIS VIVAS: APRENDER, EXPLORAR, CAIXA DE FERRAMENTAS RESTORE4LIFE» (adiante designada «esta plataforma» ou «a Caixa de ferramentas») foi desenvolvida no âmbito do Projeto.",
+      "p3": "Estes Termos de Utilização regulam o acesso e a utilização desta plataforma e de todos os conteúdos, materiais e recursos disponíveis na Caixa de ferramentas. Todo o conteúdo da Caixa de ferramentas faz parte do Projeto e está sujeito a estes Termos de Utilização. Ao aceder ou utilizar esta plataforma, ou qualquer conteúdo da Caixa de ferramentas, aceita ficar vinculado a estes Termos de Utilização."
+    },
+    "section2": {
+      "title": "2. Definições",
+      "consortium": "«O Consórcio» designa todos os signatários, com exceção da Comissão Europeia, do Acordo de Subvenção 101112736, que podem deter direitos de propriedade intelectual, a título individual ou conjunto, sobre os resultados do projeto.",
+      "materials": "«Materiais» designa toda a informação, conteúdo, dados, documentos (por exemplo, livros brancos, brochuras, fichas técnicas, perguntas frequentes, modelos, comunicados de imprensa, etc.), descarregamentos, ficheiros, texto, imagens, fotografias, gráficos, vídeos, transmissões web, publicações, ferramentas, recursos, software, código, programas, aplicações e produtos disponibilizados ou tornados acessíveis através do site."
+    },
+    "section3": {
+      "title": "3. Utilização dos materiais",
+      "p1": "Os Materiais deste site foram desenvolvidos como materiais educativos e destinam-se a fins educativos e não comerciais.",
+      "license": "Licença:",
+      "licenseDesc": "Todos os Materiais deste site estão licenciados ao abrigo da licença Creative Commons Atribuição-NãoComercial 4.0 Internacional (CC BY-NC 4.0). Isto significa que pode, livremente:",
+      "licenseShare": "Partilhar — copiar e redistribuir o material em qualquer suporte ou formato",
+      "licenseAdapt": "Adaptar — remisturar, transformar e criar a partir do material",
+      "licenseConditions": "Nos seguintes termos:",
+      "licenseAttribution": "Atribuição — Deve dar o crédito adequado, incluir uma ligação para a licença e indicar se foram feitas alterações. Pode fazê-lo de qualquer forma razoável, mas não de uma forma que sugira que o licenciante o apoia ou aprova a sua utilização.",
+      "licenseNonCommercial": "NãoComercial — Não pode utilizar o material para fins comerciais.",
+      "licenseLink": "Para mais informações sobre a licença CC BY-NC 4.0, visite:",
+      "educationalUse": "Utilização educativa:",
+      "educationalUseDesc": "Pode copiar e utilizar livremente os Materiais para fins educativos, sem autorização prévia, desde que:",
+      "li1": "A utilização seja não comercial e de natureza educativa",
+      "li2": "Seja dada a devida atribuição ao projeto Restore4Life",
+      "li3": "Os Materiais não sejam modificados de forma a deturpar o conteúdo original",
+      "commercialUse": "Utilização comercial:",
+      "commercialUseDesc": "Copiar ou utilizar os Materiais para fins económicos ou comerciais não é permitido sem consentimento prévio, explícito e por escrito. Para pedidos de utilização comercial, contacte o titular dos direitos:"
+    },
+    "section4": {
+      "title": "4. Exclusão de responsabilidade",
+      "p1": "O Consórcio e o Projeto não são responsáveis por inexatidões, erros, omissões ou problemas que possam resultar da utilização dos Materiais ou deste site.",
+      "p2": "Os Materiais são disponibilizados «tal como se encontram», sem garantia de qualquer tipo, expressa ou implícita, incluindo, entre outras, as garantias implícitas de comercialização, adequação a um fim específico ou não violação de direitos.",
+      "p3": "O Consórcio não é responsável por quaisquer danos diretos, indiretos, incidentais, especiais, consequenciais ou punitivos decorrentes da utilização, ou da impossibilidade de utilização, dos Materiais ou deste site."
+    },
+    "section5": {
+      "title": "5. Direito de alterar os materiais",
+      "p1": "O Consórcio, enquanto titular dos direitos, reserva-se o direito de modificar, atualizar ou remover quaisquer Materiais deste site a qualquer momento, sem aviso prévio e sem assumir responsabilidade por essas alterações. O Consórcio não é obrigado a manter ou atualizar os Materiais e pode descontinuar ou alterar qualquer aspeto do site, ao seu exclusivo critério."
+    },
+    "section6": {
+      "title": "6. Direitos de propriedade intelectual",
+      "p1": "Todos os Materiais deste site estão protegidos por direitos de propriedade intelectual. O Consórcio pode deter esses direitos, a título individual ou conjunto, sobre os resultados do projeto.",
+      "p2": "Embora a utilização educativa seja permitida nos termos acima descritos, todos os outros direitos estão reservados. A utilização não autorizada dos Materiais pode violar direitos de autor, marcas ou outras leis."
+    },
+    "section7": {
+      "title": "7. Ligações a sites de terceiros",
+      "p1": "Este site pode conter ligações para sites de terceiros. O Consórcio não é responsável pelo conteúdo, pelo rigor ou pelas opiniões expressas nesses sites, que não são investigados, monitorizados nem verificados quanto ao rigor ou à completude pelo Consórcio. A inclusão de uma ligação não implica aprovação nem aval do Consórcio."
+    },
+    "section8": {
+      "title": "8. Alterações aos Termos de Utilização",
+      "p1": "O Consórcio reserva-se o direito de alterar estes Termos de Utilização a qualquer momento. As alterações produzem efeitos imediatamente após a publicação neste site. A continuação da utilização do site depois de quaisquer alterações constitui a aceitação dos Termos de Utilização modificados."
+    },
+    "section9": {
+      "title": "9. Contacto",
+      "materialsTitle": "Para questões sobre os Materiais ou pedidos de utilização comercial:",
+      "termsTitle": "Para questões sobre estes Termos de Utilização ou sobre o site em geral:",
+      "generalInquiries": "Para informações gerais sobre o projeto Restore4Life, visite"
+    },
+    "lastUpdated": "Última atualização:"
+  },
+  "privacyPolicyPage": {
+    "title": "Política de privacidade",
+    "section1": {
+      "title": "1. Introdução",
+      "content": "Esta política de privacidade descreve a forma como tratamos os seus dados pessoais quando utiliza este site. Respeitamos a sua privacidade e comprometemo-nos a proteger os seus dados pessoais em conformidade com o Regulamento Geral sobre a Proteção de Dados (RGPD)."
+    },
+    "section2": {
+      "title": "2. Responsável pelo tratamento",
+      "content": "Este site é gerido pelo projeto Restore4Life. A responsabilidade técnica cabe ao Archipelagos Institute of Marine Conservation. Para questões sobre esta política de privacidade, contacte-nos através de",
+      "website": "www.archipelagos.gr",
+      "orEmail": "ou do e-mail",
+      "email": "info@archipelagos.gr"
+    },
+    "section3": {
+      "title": "3. Dados que recolhemos",
+      "intro": "Recolhemos apenas os dados necessários ao funcionamento deste site:",
+      "analyticalData": {
+        "label": "Dados analíticos:",
+        "content": "Através do Google Analytics, recolhemos estatísticas anónimas de utilização, como o número de visitantes, as páginas vistas e o tempo de permanência no site. Estes dados só são recolhidos se tiver dado consentimento para a utilização de cookies.",
+        "important": "Não armazenamos dados pessoais que permitam identificar utilizadores individuais."
+      },
+      "technicalData": {
+        "label": "Dados técnicos:",
+        "content": "Recolhemos automaticamente certa informação técnica, como o endereço IP (anonimizado), o tipo de navegador e o sistema operativo. Estes dados são usados para fins técnicos e não servem para o identificar."
+      },
+      "important": "Importante:",
+      "importantContent": "Não armazenamos dados pessoais que possam identificar utilizadores individuais. Os dados analíticos que recolhemos são agregados e anónimos. Não conseguimos localizar nem identificar visitantes individuais através do Google Analytics."
+    },
+    "section4": {
+      "title": "4. Cookies",
+      "intro": "Este site utiliza cookies apenas para fins analíticos, através do Google Analytics. Utilizamos os seguintes tipos de cookies:",
+      "analyticalCookies": {
+        "label": "Cookies analíticos:",
+        "content": "Estes cookies ajudam-nos a perceber como os visitantes usam o site. Só são colocados se tiver dado consentimento."
+      },
+      "withdrawConsent": "Pode retirar o consentimento para os cookies a qualquer momento, apagando os cookies nas definições do navegador. Como não armazenamos dados pessoais que identifiquem utilizadores individuais, não podemos apagar dados de um utilizador específico a pedido. Pode, no entanto, limpar sempre os cookies do navegador ou desativá-los nas definições, para impedir o rastreio futuro."
+    },
+    "section5": {
+      "title": "5. Finalidades do tratamento",
+      "intro": "Utilizamos os seus dados para as seguintes finalidades:",
+      "purposes": [
+        "Melhorar o funcionamento e a experiência de utilização do site",
+        "Analisar a utilização do site para otimizar os conteúdos",
+        "Garantir a segurança técnica do site"
+      ]
+    },
+    "section6": {
+      "title": "6. Os seus direitos",
+      "intro": "Ao abrigo do RGPD, as pessoas têm determinados direitos em relação aos seus dados pessoais. No entanto,",
+      "notApplicable": "estes direitos não se aplicam no nosso caso",
+      "because": "porque:",
+      "reasons": [
+        "Não armazenamos dados pessoais que identifiquem utilizadores individuais",
+        "Todos os dados analíticos são anónimos e agregados",
+        "Não conseguimos localizar nem identificar visitantes individuais"
+      ],
+      "therefore": "Por isso, os seguintes direitos do RGPD não se aplicam:",
+      "rights": {
+        "access": {
+          "label": "Direito de acesso:",
+          "content": "Não aplicável — não temos dados pessoais seus para lhe facultar"
+        },
+        "rectification": {
+          "label": "Direito de retificação:",
+          "content": "Não aplicável — não armazenamos dados pessoais que possam ser corrigidos"
+        },
+        "erasure": {
+          "label": "Direito ao apagamento:",
+          "content": "Não aplicável — não temos dados pessoais para apagar. Pode limpar os cookies do navegador a qualquer momento"
+        },
+        "restriction": {
+          "label": "Direito à limitação:",
+          "content": "Pode retirar o consentimento para os cookies a qualquer momento, nas definições do navegador"
+        },
+        "object": {
+          "label": "Direito de oposição:",
+          "content": "Pode recusar os cookies no aviso de cookies ou desativá-los nas definições do navegador"
+        },
+        "portability": {
+          "label": "Direito à portabilidade dos dados:",
+          "content": "Não aplicável — não temos dados pessoais para exportar"
+        }
+      },
+      "contact": "Se tiver questões ou preocupações, pode contactar-nos através de",
+      "website": "www.archipelagos.gr",
+      "orEmail": "ou do e-mail",
+      "email": "info@archipelagos.gr"
+    },
+    "section7": {
+      "title": "7. Segurança",
+      "content": "Adotamos medidas técnicas e organizativas adequadas para proteger os seus dados pessoais contra acesso não autorizado, perda ou destruição. O Google Analytics utiliza endereços IP anonimizados e configurámos as definições para maximizar a privacidade. Não armazenamos dados pessoais que identifiquem utilizadores individuais."
+    },
+    "section8": {
+      "title": "8. Alterações a esta política de privacidade",
+      "content": "Reservamo-nos o direito de alterar esta política de privacidade. As alterações serão publicadas nesta página. Recomendamos que a consulte com regularidade, para se manter a par de quaisquer mudanças."
+    },
+    "section9": {
+      "title": "9. Contacto",
+      "content": "Para questões sobre esta política de privacidade ou sobre o tratamento dos seus dados pessoais, contacte-nos através de",
+      "website": "www.archipelagos.gr",
+      "orEmail": "ou do e-mail",
+      "email": "info@archipelagos.gr"
+    },
+    "lastUpdated": "Última atualização:"
+  },
+  "cookiePolicyPage": {
+    "title": "Política de cookies",
+    "section1": {
+      "title": "O que são cookies?",
+      "content": "Os cookies são pequenos ficheiros de texto que ficam no seu dispositivo quando visita um site. São muito usados para os sites funcionarem melhor e para darem informação aos respetivos proprietários."
+    },
+    "section2": {
+      "title": "Tipos de cookies que utilizamos",
+      "intro": "Este site utiliza",
+      "onlyAnalytical": "apenas cookies analíticos",
+      "viaGoogleAnalytics": "através do Google Analytics.",
+      "weDoNotUse": "Não utilizamos cookies necessários ou essenciais, nem cookies funcionais.",
+      "important": "Importante:",
+      "importantContent": "Todos os cookies usados neste site exigem o seu consentimento. Não é colocado nenhum cookie sem a sua autorização explícita."
+    },
+    "section3": {
+      "title": "Cookies analíticos (Google Analytics)",
+      "intro": "Utilizamos o Google Analytics para perceber como os visitantes interagem com o nosso site. Estes cookies ajudam-nos a recolher informação sobre:",
+      "infoItems": [
+        "O número de visitantes do site",
+        "As páginas vistas com mais frequência",
+        "Quanto tempo os visitantes permanecem no site",
+        "Como os visitantes navegam pelo site"
+      ],
+      "purpose": "Finalidade:",
+      "purposeContent": "Estes cookies ajudam-nos a melhorar o funcionamento do site e a experiência de utilização.",
+      "consentRequired": "Consentimento necessário:",
+      "consentRequiredContent": "Sim — estes cookies só são colocados se os aceitar no aviso de cookies.",
+      "dataCollected": "Dados recolhidos:",
+      "dataCollectedContent": "Todos os dados são anónimos e agregados. Não conseguimos identificar utilizadores individuais."
+    },
+    "section4": {
+      "title": "Cookies específicos utilizados",
+      "intro": "Os seguintes cookies são definidos pelo Google Analytics (apenas se tiver aceitado cookies):",
+      "cookies": {
+        "_ga": {
+          "name": "_ga",
+          "purpose": "Finalidade:",
+          "purposeContent": "Distingue utilizadores únicos",
+          "duration": "Duração:",
+          "durationContent": "2 anos",
+          "type": "Tipo:",
+          "typeContent": "Cookie próprio"
+        },
+        "_gid": {
+          "name": "_gid",
+          "purpose": "Finalidade:",
+          "purposeContent": "Distingue utilizadores únicos",
+          "duration": "Duração:",
+          "durationContent": "24 horas",
+          "type": "Tipo:",
+          "typeContent": "Cookie próprio"
+        },
+        "_gat": {
+          "name": "_gat (ou _gat_gtag_*)",
+          "purpose": "Finalidade:",
+          "purposeContent": "Limita a frequência dos pedidos",
+          "duration": "Duração:",
+          "durationContent": "1 minuto",
+          "type": "Tipo:",
+          "typeContent": "Cookie próprio"
+        }
+      },
+      "note": "Nota:",
+      "noteContent": "Estes cookies são definidos pelo Google Analytics e estão sujeitos à política de privacidade da Google. Configurámos o Google Analytics com definições que protegem a privacidade, incluindo a anonimização do IP e a desativação do Google Signals e da personalização de anúncios."
+    },
+    "section5": {
+      "title": "Gerir as suas preferências de cookies",
+      "intro": "Tem controlo total sobre os cookies neste site:",
+      "preferences": [
+        {
+          "label": "Aceitar ou recusar:",
+          "content": "Na primeira visita ao site, pode aceitar ou recusar os cookies analíticos no aviso de cookies, no fundo da página."
+        },
+        {
+          "label": "Alterar a sua preferência:",
+          "content": "Pode alterar as preferências de cookies a qualquer momento, limpando os cookies do navegador e voltando a visitar o site. O aviso de cookies volta a aparecer, para poder fazer uma nova escolha."
+        },
+        {
+          "label": "Definições do navegador:",
+          "content": "Também pode gerir os cookies diretamente nas definições do navegador. A maioria dos navegadores permite bloquear ou apagar cookies. Tenha em conta que bloquear cookies pode afetar a experiência em alguns sites."
+        }
+      ]
+    },
+    "section6": {
+      "title": "Cookies de terceiros",
+      "content": "Os cookies do Google Analytics são, tecnicamente, cookies de terceiros (definidos pela Google), mas usamo-los apenas para a análise do nosso site. Não utilizamos outros cookies de terceiros para publicidade, redes sociais ou outros fins."
+    },
+    "section7": {
+      "title": "Mais informações",
+      "intro": "Para mais informações sobre cookies e sobre como os gerir, pode visitar:",
+      "links": {
+        "allAboutCookies": "www.allaboutcookies.org",
+        "googlePrivacy": "Política de privacidade da Google"
+      },
+      "contact": "Se tiver questões sobre a nossa utilização de cookies, contacte-nos através de",
+      "website": "www.archipelagos.gr",
+      "orEmail": "ou do e-mail",
+      "email": "info@archipelagos.gr"
+    },
+    "lastUpdated": "Última atualização:"
+  },
+  "wetlandFreskPage": {
+    "title": "Wetland Fresk",
+    "description": "O Wetland Fresk é uma oficina colaborativa e interativa, pensada para os participantes explorarem o impacto das atividades humanas nos ecossistemas de zonas húmidas (incluindo planícies de maré, sapais, lagoas, etc.), as consequências desses impactos e as soluções possíveis. Em conjunto, constroem um mapa de relações de causa e efeito com um conjunto de cartas e, depois, passam à reflexão e à ação.",
+    "duration": {
+      "label": "Duração",
+      "value": "90–120 minutos"
+    },
+    "numberOfCards": {
+      "label": "Número de cartas",
+      "value": "24 cartas"
+    },
+    "teamPlayers": {
+      "label": "Participantes por equipa",
+      "value": "4–8"
+    },
+    "age": {
+      "label": "Idade",
+      "value": "a partir dos 12 anos"
+    },
+    "downloadNote": "Vais ser encaminhado para uma base de dados externa"
+  },
+  "wetland4LifePage": {
+    "title": "Wetland4Life",
+    "subtitle": "Explora o potencial das zonas húmidas numa aplicação!",
+    "whatDoesItDo": {
+      "title": "O que faz o Wetland4Life?",
+      "description": "O Wetland4Life torna o mapeamento de zonas húmidas acessível a toda a gente. Oferece formas simples e práticas de avaliar o estado de uma zona húmida e de identificar oportunidades de restauro."
+    },
+    "howItWorks": {
+      "title": "Como funciona",
+      "description": "Perguntas simples, passo a passo, guiam-te pelo processo de mapeamento. Cada local demora cerca de",
+      "time": "5 minutos",
+      "timeEnd": "a avaliar — rápido, claro e com base científica."
+    },
+    "academy": {
+      "title": "Queres saber mais?",
+      "description": "A aplicação inclui uma academia integrada, com material sobre zonas húmidas: as suas funções, as ameaças e o restauro. Quer sejas principiante ou profissional, há sempre algo novo para descobrir."
+    },
+    "callToAction": "Como as zonas húmidas são essenciais para a nossa segurança, para o ambiente e para o futuro, é fundamental perceber o seu estado atual — e onde podemos restaurar o que se perdeu. Por isso, precisamos de ti!",
+    "visitButton": "Visitar a aplicação Wetland4Life",
+    "externalLinkNote": "Esta ligação abre um site externo otimizado para telemóvel. No computador, a experiência pode ser menos cómoda.",
+    "websiteUrl": "https://wetland.restore4life-platform.eu"
+  },
+  "blueGreenSpace4AllPage": {
+    "title": "Blue-Green Space4All",
+    "subtitle": "Viaja com o Otis, a lontra, ao longo do Danúbio e enfrenta os desafios!",
+    "description": "Um jogo de computador em que viajas com o Otis, a lontra, ao longo do Danúbio. Pelo caminho, encontras desafios biológicos, físicos, químicos e sociais. Responde a perguntas, escolhe soluções e melhora o Danúbio passo a passo — enquanto juntas o maior número possível de moedas.",
+    "quizHighlight": "O teste ideal para veres quanto aprendeste sobre zonas húmidas!",
+    "playButton": "Jogar Blue-Green Space4All",
+    "externalLinkNote": "Vais abrir um site externo com o jogo.",
+    "websiteUrl": "http://game.restore4life-platform.eu"
+  },
+  "wetlandEduRepoPage": {
+    "title": "Explorar o repositório Wet-Edu",
+    "subtitle": "Explorar projetos e recursos relacionados",
+    "allTopics": "Todos os temas",
+    "clickToOpen": "Clica num projeto para o abrir num novo separador",
+    "opensInNewTab": "Abre num novo separador",
+    "previous": "Anterior",
+    "next": "Seguinte",
+    "page": "Página",
+    "of": "de",
+    "topics": {
+      "Floodplain living environment": "Ambiente vivo das planícies aluviais",
+      "Floodplain mapping": "Mapeamento de planícies aluviais",
+      "Flood control": "Controlo de cheias",
+      "Habitat assessment": "Avaliação de habitats",
+      "Carbon sequestration": "Sequestro de carbono",
+      "Self purification": "Autodepuração",
+      "Constructed wetlands": "Zonas húmidas de tratamento",
+      "Aesthetics": "Estética",
+      "Art & Storytelling": "Arte e narrativas"
+    }
+  }
+}
