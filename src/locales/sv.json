@@ -32,7 +32,8 @@
         "blueGreenSpace4All": "Blue-Green Space4All",
         "wetlandFresk": "Wetland Fresk",
         "wetland4Life": "Wetland4Life",
-        "exploreWetEduRepository": "Utforska Wet-Edu-arkivet"
+        "exploreWetEduRepository": "Utforska Wet-Edu-arkivet",
+        "floodplainInnovators": "Floodplain Innovators Contest"
       }
     },
     "footer": {
@@ -81,9 +82,59 @@
         "treatmentwetlands": "Sida: Behandlingsvåtmarker",
         "bluegreen": "Blue-Green Space4All",
         "environmentalToolbox": "Miljöverktygslåda",
+        "floodplainInnovators": "Floodplain Innovators Contest",
         "privacy": "Integritetspolicy",
         "cookies": "Cookiepolicy",
         "termsofuse": "Användarvillkor"
+      }
+    },
+    "floodplainInnovatorsPage": {
+      "title": "Floodplain Innovators Contest",
+      "subtitle": "Tävling: modeller av våtmarkens funktioner",
+      "aboutTitle": "Om tävlingen",
+      "about": "Elever mellan 6 och 19 år bjöds in till FLOODPLAIN INNOVATORS: Wetland Functions Modelling Contest, en internationell tävling i projektet Restore4Life. Tävlingen visar hur våtmarker stöder människors välbefinnande: de ger resurser, dämpar översvämningar och torka, filtrerar föroreningar och har ett kulturellt värde. Deltagarna visade de här rollerna med egna modeller, brädspel, kortfilmer eller bilderböcker. Här är resultaten.",
+      "results": "Resultat",
+      "seeVideo": "Spela videon",
+      "openOnYouTube": "Öppna på YouTube",
+      "readMore": "Läs boken",
+      "source": "Se originalsidan på restore4life.eu",
+      "invitationTitle": "Er tur",
+      "invitation": "Tävlingen är avslutad, men vi tar alltid gärna emot arbeten som skolor har gjort själva. Det är ett starkt sätt att lära sig och visar varför restaurering av våtmarker är viktig.",
+      "invitationChallenge": "Vill din klass anta utmaningen och göra ett spel, en video eller en bilderbok om restaurering av våtmarker? Skapa den och dela den med oss!",
+      "invitationAction": "Dela den med oss",
+      "bannerLead": "Spel, filmer och bilderböcker från skolor i hela Europa.",
+      "bannerCta": "Se resultaten",
+      "categories": {
+        "boardGames": "Brädspel",
+        "movies": "Filmer",
+        "models": "Våtmarksmodeller",
+        "books": "Bilderböcker"
+      },
+      "team": "Lag",
+      "school": "Skola",
+      "country": "Land",
+      "award": "Pris",
+      "countries": {
+        "bg": "Bulgarien",
+        "sk": "Slovakien",
+        "be": "Belgien",
+        "rs": "Serbien",
+        "es": "Spanien",
+        "ua": "Ukraina",
+        "se": "Sverige"
+      },
+      "awards": {
+        "bestBoardGame": "Bästa brädspel",
+        "mostDocumentedBoardGame": "Bäst dokumenterade brädspel",
+        "mostInnovativeBoardGame": "Mest innovativa brädspel",
+        "mostCreativeBoardGame": "Mest kreativa brädspel",
+        "mostOriginalBoardGame": "Mest originella brädspel",
+        "bestMovie": "Bästa film",
+        "bestAnimatedMovie": "Bästa animerade film",
+        "bestWetlandModel": "Bästa våtmarksmodell",
+        "mostCreativeWetlandModel": "Mest kreativa våtmarksmodell",
+        "bestPictureBook": "Bästa bilderbok",
+        "mostOriginalPictureBook": "Mest originella bilderbok"
       }
     },
     "carbonPage": {

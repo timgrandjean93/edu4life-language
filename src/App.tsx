@@ -19,6 +19,7 @@ import { WetlandEduRepoPage } from './components/pages/WetlandEduRepoPage';
 import { TreatmentWetlandsPage } from './components/pages/TreatmentWetlandsPage';
 import { BlueGreenSpace4AllPage } from './components/pages/BlueGreenSpace4AllPage';
 import { EnvironmentalToolboxPage } from './components/pages/EnvironmentalToolboxPage';
+import { FloodplainInnovatorsPage } from './components/pages/FloodplainInnovatorsPage';
 import { PrivacyPolicyPage } from './components/pages/PrivacyPolicyPage';
 import { CookiePolicyPage } from './components/pages/CookiePolicyPage';
 import { TermsOfUsePage } from './components/pages/TermsOfUsePage';
@@ -27,7 +28,7 @@ import { useTranslation } from 'react-i18next';
 import { LanguageSelectionModal } from './components/LanguageSelectionModal';
 import { Analytics } from '@vercel/analytics/react';
 
-type PageType = 'home' | 'riparian' | 'mapwetland' | 'floodplain' | 'floodcontrol' | 'carbon' | 'selfpurification' | 'art' | 'people' | 'aesthetics' | 'wetlandfresk' | 'wetland4life' | 'wetlandEduRepo' | 'treatmentwetlands' | 'bluegreen' | 'environmentalToolbox' | 'privacy' | 'cookies' | 'termsofuse';
+type PageType = 'home' | 'riparian' | 'mapwetland' | 'floodplain' | 'floodcontrol' | 'carbon' | 'selfpurification' | 'art' | 'people' | 'aesthetics' | 'wetlandfresk' | 'wetland4life' | 'wetlandEduRepo' | 'treatmentwetlands' | 'bluegreen' | 'environmentalToolbox' | 'floodplain-innovators' | 'privacy' | 'cookies' | 'termsofuse';
 
 // Helper function to get page from URL pathname
 const getPageFromURL = (): PageType => {
@@ -37,7 +38,7 @@ const getPageFromURL = (): PageType => {
   const pageName = segments[0] || 'home';
   
   // Map URL paths to page types
-  const validPages: PageType[] = ['home', 'riparian', 'mapwetland', 'floodplain', 'floodcontrol', 'carbon', 'selfpurification', 'art', 'people', 'aesthetics', 'wetlandfresk', 'wetland4life', 'wetlandEduRepo', 'treatmentwetlands', 'bluegreen', 'environmentalToolbox', 'privacy', 'cookies', 'termsofuse'];
+  const validPages: PageType[] = ['home', 'riparian', 'mapwetland', 'floodplain', 'floodcontrol', 'carbon', 'selfpurification', 'art', 'people', 'aesthetics', 'wetlandfresk', 'wetland4life', 'wetlandEduRepo', 'treatmentwetlands', 'bluegreen', 'environmentalToolbox', 'floodplain-innovators', 'privacy', 'cookies', 'termsofuse'];
   
   if (validPages.includes(pageName as PageType)) {
     return pageName as PageType;
@@ -277,6 +278,12 @@ function App() {
             onHomeClick={() => navigateTo('home')}
           />
         );
+      case 'floodplain-innovators':
+        return (
+          <FloodplainInnovatorsPage
+            onHomeClick={() => navigateTo('home')}
+          />
+        );
       case 'privacy':
         return (
           <PrivacyPolicyPage
@@ -356,6 +363,7 @@ function App() {
       treatmentwetlands: t('pages.titles.treatmentwetlands'),
       bluegreen: t('pages.titles.bluegreen'),
       environmentalToolbox: t('pages.titles.environmentalToolbox'),
+      'floodplain-innovators': t('pages.titles.floodplainInnovators'),
       privacy: t('pages.titles.privacy'),
       cookies: t('pages.titles.cookies'),
       termsofuse: t('pages.titles.termsofuse'),

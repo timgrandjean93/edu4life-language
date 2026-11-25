@@ -32,7 +32,8 @@
       "blueGreenSpace4All": "Uiterwaarden voor iedereen",
       "wetlandFresk": "Wetland Fresk",
       "wetland4Life": "Wetland4Life",
-      "exploreWetEduRepository": "Uiterwaarden Educatie"
+      "exploreWetEduRepository": "Uiterwaarden Educatie",
+      "floodplainInnovators": "Floodplain Innovators Contest"
     }
   },
   "footer": {
@@ -81,9 +82,59 @@
       "treatmentwetlands": "Uiterwaarden als filter",
       "bluegreen": "Uiterwaarden voor iedereen",
       "environmentalToolbox": "Milieutoolbox",
+      "floodplainInnovators": "Floodplain Innovators Contest",
       "privacy": "Privacybeleid",
       "cookies": "Cookiebeleid",
       "termsofuse": "Gebruikersvoorwaarden"
+    }
+  },
+  "floodplainInnovatorsPage": {
+    "title": "Floodplain Innovators Contest",
+    "subtitle": "Wedstrijd: modellen van wetlandfuncties",
+    "aboutTitle": "Over de wedstrijd",
+    "about": "Leerlingen van 6 tot 19 jaar werden uitgenodigd voor FLOODPLAIN INNOVATORS: Wetland Functions Modelling Contest, een internationale wedstrijd van het Restore4Life-project. De wedstrijd laat zien hoe wetlands het menselijk welzijn ondersteunen: ze leveren hulpbronnen, temperen overstromingen en droogte, filteren vervuiling en hebben culturele waarde. Deelnemers toonden die rollen met zelfgemaakte modellen, bordspellen, korte films of prentenboeken. Dit zijn de resultaten.",
+    "results": "Resultaten",
+    "seeVideo": "Speel de video",
+    "openOnYouTube": "Open op YouTube",
+    "readMore": "Lees het boek",
+    "source": "Bekijk de originele pagina op restore4life.eu",
+    "invitationTitle": "Jullie beurt",
+    "invitation": "De wedstrijd is afgelopen, maar we zijn altijd blij om zelfgemaakte initiatieven van scholen toe te voegen. Het is leerzaam, en het laat zien hoe waardevol wetlandherstel is.",
+    "invitationChallenge": "Zie jij de uitdaging als klas om ook een game, een video of een tekeningenboek te maken over wetlandherstel? Maak het en deel het met ons!",
+    "invitationAction": "Deel het met ons",
+    "bannerLead": "Games, films en prentenboeken van scholen uit heel Europa.",
+    "bannerCta": "Bekijk de resultaten",
+    "categories": {
+      "boardGames": "Bordspellen",
+      "movies": "Films",
+      "models": "Wetlandmodellen",
+      "books": "Prentenboeken"
+    },
+    "team": "Team",
+    "school": "School",
+    "country": "Land",
+    "award": "Prijs",
+    "countries": {
+      "bg": "Bulgarije",
+      "sk": "Slowakije",
+      "be": "België",
+      "rs": "Servië",
+      "es": "Spanje",
+      "ua": "Oekraïne",
+      "se": "Zweden"
+    },
+    "awards": {
+      "bestBoardGame": "Beste bordspel",
+      "mostDocumentedBoardGame": "Best gedocumenteerde bordspel",
+      "mostInnovativeBoardGame": "Meest innovatieve bordspel",
+      "mostCreativeBoardGame": "Meest creatieve bordspel",
+      "mostOriginalBoardGame": "Meest originele bordspel",
+      "bestMovie": "Beste film",
+      "bestAnimatedMovie": "Beste animatiefilm",
+      "bestWetlandModel": "Beste wetlandmodel",
+      "mostCreativeWetlandModel": "Meest creatieve wetlandmodel",
+      "bestPictureBook": "Beste prentenboek",
+      "mostOriginalPictureBook": "Meest originele prentenboek"
     }
   },
   "carbonPage": {

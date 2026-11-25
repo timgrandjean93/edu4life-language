@@ -6,7 +6,7 @@ import type { ClickableComponent } from '../data/clickableComponents';
 
 interface HomePageProps {
   onComponentClick?: (component: ClickableComponent) => void;
-  onNavigate?: (page: 'home' | 'riparian' | 'mapwetland' | 'floodplain' | 'floodcontrol' | 'carbon' | 'selfpurification' | 'art' | 'people' | 'aesthetics' | 'wetlandfresk' | 'wetland4life' | 'wetlandEduRepo' | 'treatmentwetlands' | 'bluegreen' | 'environmentalToolbox') => void;
+  onNavigate?: (page: 'home' | 'riparian' | 'mapwetland' | 'floodplain' | 'floodcontrol' | 'carbon' | 'selfpurification' | 'art' | 'people' | 'aesthetics' | 'wetlandfresk' | 'wetland4life' | 'wetlandEduRepo' | 'treatmentwetlands' | 'bluegreen' | 'environmentalToolbox' | 'floodplain-innovators') => void;
 }
 
 // Base design size (matches original): 1920x1080
@@ -107,6 +107,7 @@ export const HomePage: React.FC<HomePageProps> = ({ onComponentClick: _onCompone
   const riverRef = useRef<HTMLDivElement>(null);
   const riverImgRef = useRef<HTMLImageElement>(null);
   const [showCreditsModal, setShowCreditsModal] = useState(false);
+  const [bannerHover, setBannerHover] = useState(false);
   const [overlayBox, setOverlayBox] = useState<{ left: number; top: number; w: number; h: number; s: number }>({ 
     left: 0, top: 0, w: 0, h: 0, s: 1 
   });
@@ -270,6 +271,14 @@ export const HomePage: React.FC<HomePageProps> = ({ onComponentClick: _onCompone
     .map(key => MENU_ITEMS.find(item => item.key === key))
     .filter((item): item is NonNullable<typeof item> => item != null);
 
+  const bannerImages = [
+    '/assets/contest/guardians-1.jpg',
+    '/assets/contest/captain-drop.jpg',
+    '/assets/contest/donana.jpg',
+    '/assets/contest/stork.jpg',
+    '/assets/contest/wetland-warriors.jpg',
+  ];
+
   return (
     <div className="relative w-full homepage-container" style={{ 
       width: '100%',
@@ -280,7 +289,6 @@ export const HomePage: React.FC<HomePageProps> = ({ onComponentClick: _onCompone
       display: 'flex',
       flexDirection: 'column'
     }}>
-      {/* Credits image - Hidden on mobile */}
       {!isMobile && (
       <div style={{
         position: 'absolute',
@@ -386,7 +394,7 @@ export const HomePage: React.FC<HomePageProps> = ({ onComponentClick: _onCompone
           display: 'flex',
           flexDirection: 'column',
           alignItems: 'center',
-          paddingBottom: '60px'
+          paddingBottom: '28px'
         }}>
           {/* River Image - Full Width - Overlaps with title */}
           <div style={{
@@ -539,6 +547,92 @@ export const HomePage: React.FC<HomePageProps> = ({ onComponentClick: _onCompone
           </div>
         </div>
       )}
+
+      <div
+        role="link"
+        tabIndex={0}
+        aria-label={`${t('floodplainInnovatorsPage.title')}. ${t('floodplainInnovatorsPage.bannerCta')}`}
+        onClick={() => onNavigate && onNavigate('floodplain-innovators')}
+        onKeyDown={(event) => {
+          if (event.key === 'Enter' || event.key === ' ') {
+            event.preventDefault();
+            onNavigate && onNavigate('floodplain-innovators');
+          }
+        }}
+        onMouseEnter={() => setBannerHover(true)}
+        onMouseLeave={() => setBannerHover(false)}
+        style={{
+          width: '100%',
+          marginTop: isMobile ? '36px' : 'clamp(72px, 6vw, 120px)',
+          backgroundColor: bannerHover ? '#e7f0ea' : '#f3f7f4',
+          borderTop: '1px solid rgba(81,114,124,0.16)',
+          display: 'flex',
+          flexDirection: isMobile ? 'column' : 'row',
+          alignItems: isMobile ? 'flex-start' : 'center',
+          justifyContent: 'space-between',
+          gap: isMobile ? '14px' : '32px',
+          padding: isMobile ? '16px 20px' : '18px 56px',
+          cursor: 'pointer',
+          transition: 'background-color 0.2s ease',
+        }}
+      >
+        <div style={{
+          display: 'flex',
+          flexDirection: 'column',
+          alignItems: 'flex-start',
+          gap: '8px',
+          minWidth: 0,
+        }}>
+          <div style={{
+            fontFamily: 'Comfortaa, sans-serif',
+            fontSize: isMobile ? '16px' : '18px',
+            fontWeight: 700,
+            lineHeight: 1.3,
+            color: '#406A46',
+          }}>
+            {t('floodplainInnovatorsPage.title')}
+          </div>
+          <div style={{
+            fontFamily: 'Comfortaa, sans-serif',
+            fontSize: '14px',
+            lineHeight: 1.45,
+            color: '#51727C',
+            maxWidth: '560px',
+          }}>
+            {t('floodplainInnovatorsPage.bannerLead')}
+          </div>
+          <span style={{
+            marginTop: '2px',
+            fontFamily: 'Comfortaa, sans-serif',
+            fontWeight: 700,
+            fontSize: '14px',
+            color: '#406A46',
+          }}>
+            {t('floodplainInnovatorsPage.bannerCta')} →
+          </span>
+        </div>
+        <div aria-hidden="true" style={{
+          display: 'flex',
+          gap: '8px',
+          flexShrink: 0,
+        }}>
+          {bannerImages.slice(0, isMobile ? 3 : 4).map((src) => (
+            <img
+              key={src}
+              src={src}
+              alt=""
+              style={{
+                width: isMobile ? '72px' : '84px',
+                height: isMobile ? '52px' : '60px',
+                objectFit: 'cover',
+                borderRadius: '10px',
+                display: 'block',
+                opacity: 0.92,
+              }}
+            />
+          ))}
+        </div>
+      </div>
     </div>
   );
 };

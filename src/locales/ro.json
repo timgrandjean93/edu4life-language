@@ -32,7 +32,8 @@
       "blueGreenSpace4All": "Space4All Albastru-Verde",
       "wetlandFresk": "Wetland Fresk",
       "wetland4Life": "Wetland4Life",
-      "exploreWetEduRepository": "Explorează Wet- Edu Arhiva"
+      "exploreWetEduRepository": "Explorează Wet- Edu Arhiva",
+      "floodplainInnovators": "Floodplain Innovators Contest"
     }
   },
   "footer": {
@@ -81,9 +82,59 @@
       "treatmentwetlands": "Zone umede construite",
       "bluegreen": "Blue-Green Space 4 All",
       "environmentalToolbox": "Wet- Edu Arhivax",
+      "floodplainInnovators": "Floodplain Innovators Contest",
       "privacy": "Privacy Policy",
       "cookies": "Cookie Policy",
       "termsofuse": "Terms of Use"
+    }
+  },
+  "floodplainInnovatorsPage": {
+    "title": "Floodplain Innovators Contest",
+    "subtitle": "Concurs: modele ale funcțiilor zonelor umede",
+    "aboutTitle": "Despre concurs",
+    "about": "Elevii cu vârste între 6 și 19 ani au fost invitați la FLOODPLAIN INNOVATORS: Wetland Functions Modelling Contest, un concurs internațional al proiectului Restore4Life. Concursul arată cum zonele umede susțin bunăstarea oamenilor: oferă resurse, atenuează inundațiile și seceta, filtrează poluarea și au valoare culturală. Participanții au arătat aceste roluri prin modele proprii, jocuri de societate, filme scurte sau cărți ilustrate. Iată rezultatele.",
+    "results": "Rezultate",
+    "seeVideo": "Redă videoclipul",
+    "openOnYouTube": "Deschide pe YouTube",
+    "readMore": "Citește cartea",
+    "source": "Vezi pagina originală pe restore4life.eu",
+    "invitationTitle": "E rândul vostru",
+    "invitation": "Concursul s-a încheiat, dar ne bucurăm întotdeauna să adăugăm lucrări făcute de școli. Este un mod puternic de a învăța și arată de ce contează refacerea zonelor umede.",
+    "invitationChallenge": "Vrea clasa voastră să accepte provocarea și să creeze un joc, un videoclip sau o carte ilustrată despre refacerea zonelor umede? Creați-l și împărtășiți-l cu noi!",
+    "invitationAction": "Împărtășiți-l cu noi",
+    "bannerLead": "Jocuri, filme și cărți ilustrate realizate de școli din toată Europa.",
+    "bannerCta": "Vezi rezultatele",
+    "categories": {
+      "boardGames": "Jocuri de societate",
+      "movies": "Filme",
+      "models": "Modele de zone umede",
+      "books": "Cărți ilustrate"
+    },
+    "team": "Echipă",
+    "school": "Școală",
+    "country": "Țară",
+    "award": "Premiu",
+    "countries": {
+      "bg": "Bulgaria",
+      "sk": "Slovacia",
+      "be": "Belgia",
+      "rs": "Serbia",
+      "es": "Spania",
+      "ua": "Ucraina",
+      "se": "Suedia"
+    },
+    "awards": {
+      "bestBoardGame": "Cel mai bun joc de societate",
+      "mostDocumentedBoardGame": "Cel mai bine documentat joc de societate",
+      "mostInnovativeBoardGame": "Cel mai inovator joc de societate",
+      "mostCreativeBoardGame": "Cel mai creativ joc de societate",
+      "mostOriginalBoardGame": "Cel mai original joc de societate",
+      "bestMovie": "Cel mai bun film",
+      "bestAnimatedMovie": "Cel mai bun film de animație",
+      "bestWetlandModel": "Cel mai bun model de zonă umedă",
+      "mostCreativeWetlandModel": "Cel mai creativ model de zonă umedă",
+      "bestPictureBook": "Cea mai bună carte ilustrată",
+      "mostOriginalPictureBook": "Cea mai originală carte ilustrată"
     }
   },
   "carbonPage": {

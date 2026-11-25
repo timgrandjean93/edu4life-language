@@ -32,7 +32,8 @@
       "blueGreenSpace4All": "Blue-Green Space4All",
       "wetlandFresk": "Wetland Fresk",
       "wetland4Life": "Wetland4Life",
-      "exploreWetEduRepository": "Explorar o repositório Wet-Edu"
+      "exploreWetEduRepository": "Explorar o repositório Wet-Edu",
+      "floodplainInnovators": "Floodplain Innovators Contest"
     }
   },
   "footer": {
@@ -81,9 +82,59 @@
       "treatmentwetlands": "Zonas húmidas de tratamento",
       "bluegreen": "Blue-Green Space4All",
       "environmentalToolbox": "Caixa de ferramentas ambiental",
+      "floodplainInnovators": "Floodplain Innovators Contest",
       "privacy": "Política de privacidade",
       "cookies": "Política de cookies",
       "termsofuse": "Termos de utilização"
+    }
+  },
+  "floodplainInnovatorsPage": {
+    "title": "Floodplain Innovators Contest",
+    "subtitle": "Concurso: modelos das funções das zonas húmidas",
+    "aboutTitle": "Sobre o concurso",
+    "about": "Alunos dos 6 aos 19 anos foram convidados a participar no FLOODPLAIN INNOVATORS: Wetland Functions Modelling Contest, um concurso internacional do projeto Restore4Life. O concurso mostra como as zonas húmidas sustentam o bem-estar humano: fornecem recursos, atenuam cheias e secas, filtram a poluição e têm valor cultural. Os participantes mostraram esses papéis com modelos próprios, jogos de tabuleiro, curtas-metragens ou livros ilustrados. Aqui estão os resultados.",
+    "results": "Resultados",
+    "seeVideo": "Reproduzir o vídeo",
+    "openOnYouTube": "Abrir no YouTube",
+    "readMore": "Ler o livro",
+    "source": "Ver a página original em restore4life.eu",
+    "invitationTitle": "É a vossa vez",
+    "invitation": "O concurso terminou, mas temos sempre gosto em acrescentar trabalhos feitos pelas escolas. É uma forma forte de aprender e mostra porque importa restaurar as zonas húmidas.",
+    "invitationChallenge": "A vossa turma quer aceitar o desafio e criar um jogo, um vídeo ou um livro ilustrado sobre a restauração de zonas húmidas? Criem-no e partilhem-no connosco!",
+    "invitationAction": "Partilhem connosco",
+    "bannerLead": "Jogos, filmes e livros ilustrados de escolas de toda a Europa.",
+    "bannerCta": "Ver os resultados",
+    "categories": {
+      "boardGames": "Jogos de tabuleiro",
+      "movies": "Filmes",
+      "models": "Modelos de zonas húmidas",
+      "books": "Livros ilustrados"
+    },
+    "team": "Equipa",
+    "school": "Escola",
+    "country": "País",
+    "award": "Prémio",
+    "countries": {
+      "bg": "Bulgária",
+      "sk": "Eslováquia",
+      "be": "Bélgica",
+      "rs": "Sérvia",
+      "es": "Espanha",
+      "ua": "Ucrânia",
+      "se": "Suécia"
+    },
+    "awards": {
+      "bestBoardGame": "Melhor jogo de tabuleiro",
+      "mostDocumentedBoardGame": "Jogo de tabuleiro mais bem documentado",
+      "mostInnovativeBoardGame": "Jogo de tabuleiro mais inovador",
+      "mostCreativeBoardGame": "Jogo de tabuleiro mais criativo",
+      "mostOriginalBoardGame": "Jogo de tabuleiro mais original",
+      "bestMovie": "Melhor filme",
+      "bestAnimatedMovie": "Melhor filme de animação",
+      "bestWetlandModel": "Melhor modelo de zona húmida",
+      "mostCreativeWetlandModel": "Modelo de zona húmida mais criativo",
+      "bestPictureBook": "Melhor livro ilustrado",
+      "mostOriginalPictureBook": "Livro ilustrado mais original"
     }
   },
   "carbonPage": {

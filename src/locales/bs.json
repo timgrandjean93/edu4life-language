@@ -32,7 +32,8 @@
       "blueGreenSpace4All": "Blue-Green Space4All",
       "wetlandFresk": "Wetland Fresk",
       "wetland4Life": "Wetland4Life",
-      "exploreWetEduRepository": "Istražite Wet-Edu repozitorij"
+      "exploreWetEduRepository": "Istražite Wet-Edu repozitorij",
+      "floodplainInnovators": "Floodplain Innovators Contest"
     }
   },
   "cookieConsent": {
@@ -74,9 +75,59 @@
       "treatmentwetlands": "Tretmanske močvare",
       "bluegreen": "Blue-Green Space 4 All",
       "environmentalToolbox": "Environmental Toolbox",
+      "floodplainInnovators": "Floodplain Innovators Contest",
       "privacy": "Privacy Policy",
       "cookies": "Cookie Policy",
       "termsofuse": "Terms of Use"
+    }
+  },
+  "floodplainInnovatorsPage": {
+    "title": "Floodplain Innovators Contest",
+    "subtitle": "Takmičenje: modeli funkcija močvara",
+    "aboutTitle": "O takmičenju",
+    "about": "Učenici od 6 do 19 godina bili su pozvani na FLOODPLAIN INNOVATORS: Wetland Functions Modelling Contest, međunarodno takmičenje projekta Restore4Life. Takmičenje pokazuje kako močvare održavaju dobrobit ljudi: daju resurse, ublažavaju poplave i suše, filtriraju zagađenje i imaju kulturnu vrijednost. Učesnici su te uloge prikazali vlastitim modelima, društvenim igrama, kratkim filmovima ili slikovnicama. Ovo su rezultati.",
+    "results": "Rezultati",
+    "seeVideo": "Pokreni video",
+    "openOnYouTube": "Otvori na YouTubeu",
+    "readMore": "Pročitaj knjigu",
+    "source": "Pogledaj izvornu stranicu na restore4life.eu",
+    "invitationTitle": "Vi ste na redu",
+    "invitation": "Takmičenje je završeno, ali uvijek rado dodajemo radove koje su škole same napravile. To je moćan način učenja i pokazuje zašto je obnova močvara važna.",
+    "invitationChallenge": "Želi li vaš razred prihvatiti izazov i napraviti igru, video ili slikovnicu o obnovi močvara? Napravite je i podijelite s nama!",
+    "invitationAction": "Podijelite s nama",
+    "bannerLead": "Igre, filmovi i slikovnice škola iz cijele Evrope.",
+    "bannerCta": "Pogledajte rezultate",
+    "categories": {
+      "boardGames": "Društvene igre",
+      "movies": "Filmovi",
+      "models": "Modeli močvara",
+      "books": "Slikovnice"
+    },
+    "team": "Tim",
+    "school": "Škola",
+    "country": "Država",
+    "award": "Nagrada",
+    "countries": {
+      "bg": "Bugarska",
+      "sk": "Slovačka",
+      "be": "Belgija",
+      "rs": "Srbija",
+      "es": "Španija",
+      "ua": "Ukrajina",
+      "se": "Švedska"
+    },
+    "awards": {
+      "bestBoardGame": "Najbolja društvena igra",
+      "mostDocumentedBoardGame": "Najbolje dokumentovana društvena igra",
+      "mostInnovativeBoardGame": "Najinovativnija društvena igra",
+      "mostCreativeBoardGame": "Najkreativnija društvena igra",
+      "mostOriginalBoardGame": "Najoriginalnija društvena igra",
+      "bestMovie": "Najbolji film",
+      "bestAnimatedMovie": "Najbolji animirani film",
+      "bestWetlandModel": "Najbolji model močvare",
+      "mostCreativeWetlandModel": "Najkreativniji model močvare",
+      "bestPictureBook": "Najbolja slikovnica",
+      "mostOriginalPictureBook": "Najoriginalnija slikovnica"
     }
   },
   "carbonPage": {

@@ -32,7 +32,8 @@
         "blueGreenSpace4All": "Blue-Green Space4All",
         "wetlandFresk": "Wetland Fresk",
         "wetland4Life": "Wetland4Life",
-        "exploreWetEduRepository": "Разгледай хранилището Wet-Edu"
+        "exploreWetEduRepository": "Разгледай хранилището Wet-Edu",
+        "floodplainInnovators": "Floodplain Innovators Contest"
       }
     },
     "footer": {
@@ -81,9 +82,59 @@
         "treatmentwetlands": "Страница „Пречиствателни влажни зони“",
         "bluegreen": "Blue-Green Space4All",
         "environmentalToolbox": "Екологичен наръчник",
+        "floodplainInnovators": "Floodplain Innovators Contest",
         "privacy": "Политика за поверителност",
         "cookies": "Политика за бисквитките",
         "termsofuse": "Условия за ползване"
+      }
+    },
+    "floodplainInnovatorsPage": {
+      "title": "Floodplain Innovators Contest",
+      "subtitle": "Конкурс: модели на функциите на влажните зони",
+      "aboutTitle": "За конкурса",
+      "about": "Ученици на възраст от 6 до 19 години бяха поканени да участват във FLOODPLAIN INNOVATORS: Wetland Functions Modelling Contest, международен конкурс на проекта Restore4Life. Конкурсът показва как влажните зони поддържат човешкото благосъстояние: дават ресурси, смекчават наводненията и сушата, филтрират замърсяването и имат културна стойност. Участниците показаха тези роли със собствени модели, настолни игри, кратки филми или книжки с картинки. Ето резултатите.",
+      "results": "Резултати",
+      "seeVideo": "Пусни видеото",
+      "openOnYouTube": "Отвори в YouTube",
+      "readMore": "Прочети книгата",
+      "source": "Виж оригиналната страница на restore4life.eu",
+      "invitationTitle": "Ваш ред е",
+      "invitation": "Конкурсът приключи, но винаги се радваме да добавяме работи, направени от училища. Това е силен начин за учене и показва защо възстановяването на влажните зони е важно.",
+      "invitationChallenge": "Иска ли вашият клас да приеме предизвикателството и да направи игра, видео или книжка с картинки за възстановяването на влажните зони? Направете я и я споделете с нас!",
+      "invitationAction": "Споделете с нас",
+      "bannerLead": "Игри, филми и книжки с картинки от училища в цяла Европа.",
+      "bannerCta": "Вижте резултатите",
+      "categories": {
+        "boardGames": "Настолни игри",
+        "movies": "Филми",
+        "models": "Модели на влажни зони",
+        "books": "Книжки с картинки"
+      },
+      "team": "Отбор",
+      "school": "Училище",
+      "country": "Държава",
+      "award": "Награда",
+      "countries": {
+        "bg": "България",
+        "sk": "Словакия",
+        "be": "Белгия",
+        "rs": "Сърбия",
+        "es": "Испания",
+        "ua": "Украйна",
+        "se": "Швеция"
+      },
+      "awards": {
+        "bestBoardGame": "Най-добра настолна игра",
+        "mostDocumentedBoardGame": "Най-добре документирана настолна игра",
+        "mostInnovativeBoardGame": "Най-иновативна настолна игра",
+        "mostCreativeBoardGame": "Най-креативна настолна игра",
+        "mostOriginalBoardGame": "Най-оригинална настолна игра",
+        "bestMovie": "Най-добър филм",
+        "bestAnimatedMovie": "Най-добър анимационен филм",
+        "bestWetlandModel": "Най-добър модел на влажна зона",
+        "mostCreativeWetlandModel": "Най-креативен модел на влажна зона",
+        "bestPictureBook": "Най-добра книжка с картинки",
+        "mostOriginalPictureBook": "Най-оригинална книжка с картинки"
       }
     },
     "carbonPage": {

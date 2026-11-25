@@ -32,7 +32,8 @@
       "blueGreenSpace4All": "Blue-Green Space4All",
       "wetlandFresk": "Wetland Fresk",
       "wetland4Life": "Wetland4Life",
-      "exploreWetEduRepository": "Explore Wet-Edu Repository"
+      "exploreWetEduRepository": "Explore Wet-Edu Repository",
+      "floodplainInnovators": "Floodplain Innovators Contest"
     }
   },
   "footer": {
@@ -81,9 +82,59 @@
       "treatmentwetlands": "Treatment Wetlands Page",
       "bluegreen": "Blue-Green Space 4 All",
       "environmentalToolbox": "Environmental Toolbox",
+      "floodplainInnovators": "Floodplain Innovators Contest",
       "privacy": "Privacy Policy",
       "cookies": "Cookie Policy",
       "termsofuse": "Terms of Use"
+    }
+  },
+  "floodplainInnovatorsPage": {
+    "title": "Floodplain Innovators Contest",
+    "subtitle": "Wetland Functions Modelling Contest",
+    "aboutTitle": "About the Contest",
+    "about": "Students aged 6 to 19 were invited to participate in FLOODPLAIN INNOVATORS: Wetland Functions Modelling Contest, an international competition organized by the Restore4Life project. The contest highlights how wetlands sustain human well-being by supplying resources, mitigating floods and droughts, filtering pollutants, and offering cultural value. Participants demonstrated these roles by creating original physical models, board games, short movies, or picture books. Here are the results.",
+    "results": "Results",
+    "seeVideo": "Play video",
+    "openOnYouTube": "Open on YouTube",
+    "readMore": "Read the book",
+    "source": "View the original page on restore4life.eu",
+    "invitationTitle": "Your turn",
+    "invitation": "The contest has ended, but we are always glad to add projects made by schools. It is a powerful way to learn, and it shows why wetland restoration matters.",
+    "invitationChallenge": "Does your class want to take up the challenge and make a game, a video or a picture book about wetland restoration? Create it and share it with us!",
+    "invitationAction": "Share it with us",
+    "bannerLead": "Games, films and picture books made by schools across Europe.",
+    "bannerCta": "See the results",
+    "categories": {
+      "boardGames": "Board Games",
+      "movies": "Movies",
+      "models": "Wetland Models",
+      "books": "Story Books"
+    },
+    "team": "Team",
+    "school": "School",
+    "country": "Country",
+    "award": "Award",
+    "countries": {
+      "bg": "Bulgaria",
+      "sk": "Slovakia",
+      "be": "Belgium",
+      "rs": "Serbia",
+      "es": "Spain",
+      "ua": "Ukraine",
+      "se": "Sweden"
+    },
+    "awards": {
+      "bestBoardGame": "Best Board Game",
+      "mostDocumentedBoardGame": "Most Documented Board Game",
+      "mostInnovativeBoardGame": "Most Innovative Board Game",
+      "mostCreativeBoardGame": "Most Creative Board Game",
+      "mostOriginalBoardGame": "Most Original Board Game",
+      "bestMovie": "Best Movie",
+      "bestAnimatedMovie": "Best Animated Movie",
+      "bestWetlandModel": "Best Wetland Model",
+      "mostCreativeWetlandModel": "Most Creative Wetland Model",
+      "bestPictureBook": "Best Picture Book",
+      "mostOriginalPictureBook": "Most Original Picture Book"
     }
   },
   "carbonPage": {

@@ -32,7 +32,8 @@
       "blueGreenSpace4All": "Kék-zöld Space4All",
       "wetlandFresk": "Wetland Fresk",
       "wetland4Life": "Wetland4Life",
-      "exploreWetEduRepository": "Fedezze fel a Wet-Edu adattárat"
+      "exploreWetEduRepository": "Fedezze fel a Wet-Edu adattárat",
+      "floodplainInnovators": "Floodplain Innovators Contest"
     }
   },
   "cookieConsent": {
@@ -74,9 +75,59 @@
       "treatmentwetlands": "Treatment Wetlands Page",
       "bluegreen": "Kék-zöld Space4All",
       "environmentalToolbox": "Environmental Toolbox",
+      "floodplainInnovators": "Floodplain Innovators Contest",
       "privacy": "Privacy Policy",
       "cookies": "Cookie Policy",
       "termsofuse": "Terms of Use"
+    }
+  },
+  "floodplainInnovatorsPage": {
+    "title": "Floodplain Innovators Contest",
+    "subtitle": "Verseny: a vizes élőhelyek működésének modellezése",
+    "aboutTitle": "A versenyről",
+    "about": "A 6 és 19 év közötti diákokat meghívták a FLOODPLAIN INNOVATORS: Wetland Functions Modelling Contest versenyre, a Restore4Life projekt nemzetközi versenyére. A verseny megmutatja, hogyan támogatják a vizes élőhelyek az emberi jóllétet: erőforrásokat adnak, enyhítik az árvizeket és az aszályt, szűrik a szennyezést, és kulturális értéket hordoznak. A résztvevők ezeket a szerepeket saját modellekkel, társasjátékokkal, rövidfilmekkel vagy képeskönyvekkel mutatták be. Itt vannak az eredmények.",
+    "results": "Eredmények",
+    "seeVideo": "Videó lejátszása",
+    "openOnYouTube": "Megnyitás a YouTube-on",
+    "readMore": "A könyv elolvasása",
+    "source": "Az eredeti oldal megtekintése a restore4life.eu oldalon",
+    "invitationTitle": "Ti jöttök",
+    "invitation": "A verseny véget ért, de mindig örömmel tesszük közzé az iskolák saját készítésű munkáit. Ez erős módja a tanulásnak, és megmutatja, miért fontos a vizes élőhelyek helyreállítása.",
+    "invitationChallenge": "Vállalja az osztályotok a kihívást, és készít egy játékot, videót vagy képeskönyvet a vizes élőhelyek helyreállításáról? Készítsétek el, és osszátok meg velünk!",
+    "invitationAction": "Osszátok meg velünk",
+    "bannerLead": "Játékok, filmek és képeskönyvek iskoláktól Európa-szerte.",
+    "bannerCta": "Eredmények megtekintése",
+    "categories": {
+      "boardGames": "Társasjátékok",
+      "movies": "Filmek",
+      "models": "Vizesélőhely-modellek",
+      "books": "Képeskönyvek"
+    },
+    "team": "Csapat",
+    "school": "Iskola",
+    "country": "Ország",
+    "award": "Díj",
+    "countries": {
+      "bg": "Bulgária",
+      "sk": "Szlovákia",
+      "be": "Belgium",
+      "rs": "Szerbia",
+      "es": "Spanyolország",
+      "ua": "Ukrajna",
+      "se": "Svédország"
+    },
+    "awards": {
+      "bestBoardGame": "Legjobb társasjáték",
+      "mostDocumentedBoardGame": "Legjobban dokumentált társasjáték",
+      "mostInnovativeBoardGame": "Leginnovatívabb társasjáték",
+      "mostCreativeBoardGame": "Legkreatívabb társasjáték",
+      "mostOriginalBoardGame": "Legeredetibb társasjáték",
+      "bestMovie": "Legjobb film",
+      "bestAnimatedMovie": "Legjobb animációs film",
+      "bestWetlandModel": "Legjobb vizesélőhely-modell",
+      "mostCreativeWetlandModel": "Legkreatívabb vizesélőhely-modell",
+      "bestPictureBook": "Legjobb képeskönyv",
+      "mostOriginalPictureBook": "Legeredetibb képeskönyv"
     }
   },
   "carbonPage": {

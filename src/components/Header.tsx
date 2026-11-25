@@ -4,7 +4,7 @@ import { LanguageSwitcher } from './LanguageSwitcher';
 import { useOrientation } from '../hooks/useOrientation';
 
 interface HeaderProps {
-  onNavigate?: (page: 'home' | 'riparian' | 'mapwetland' | 'floodplain' | 'floodcontrol' | 'carbon' | 'selfpurification' | 'art' | 'people' | 'aesthetics' | 'wetlandfresk' | 'wetland4life' | 'wetlandEduRepo' | 'treatmentwetlands' | 'bluegreen' | 'environmentalToolbox') => void;
+  onNavigate?: (page: 'home' | 'riparian' | 'mapwetland' | 'floodplain' | 'floodcontrol' | 'carbon' | 'selfpurification' | 'art' | 'people' | 'aesthetics' | 'wetlandfresk' | 'wetland4life' | 'wetlandEduRepo' | 'treatmentwetlands' | 'bluegreen' | 'environmentalToolbox' | 'floodplain-innovators') => void;
 }
 
 export const Header: React.FC<HeaderProps> = ({ onNavigate }) => {
@@ -40,6 +40,7 @@ export const Header: React.FC<HeaderProps> = ({ onNavigate }) => {
       { id: 'art' as const, labelKey: 'header.menuItems.sourcesOfInspiration' },
       { id: 'wetlandfresk' as const, labelKey: 'header.externalToolsItems.wetlandFresk' },
       { id: 'wetland4life' as const, labelKey: 'header.externalToolsItems.wetland4Life' },
+      { id: 'floodplain-innovators' as const, labelKey: 'header.externalToolsItems.floodplainInnovators' },
       { id: 'bluegreen' as const, labelKey: 'header.externalToolsItems.blueGreenSpace4All', href: 'http://game.restore4life-platform.eu' as const },
     ];
 
@@ -293,6 +294,9 @@ export const Header: React.FC<HeaderProps> = ({ onNavigate }) => {
               </div>
               <div>
                 <button className="nav-button" onClick={() => onNavigate && onNavigate('wetlandEduRepo')} style={{ width: '100%', textAlign: 'left', padding: '10px 12px', background: 'none', border: 'none', cursor: 'pointer', fontFamily: 'Comfortaa, sans-serif', fontWeight: 'bold', fontSize: '16px', color: '#406A46' }}>{t('header.externalToolsItems.exploreWetEduRepository')}</button>
+              </div>
+              <div>
+                <button className="nav-button" onClick={() => onNavigate && onNavigate('floodplain-innovators')} style={{ width: '100%', textAlign: 'left', padding: '10px 12px', background: 'none', border: 'none', cursor: 'pointer', fontFamily: 'Comfortaa, sans-serif', fontWeight: 'bold', fontSize: '16px', color: '#406A46' }}>{t('header.externalToolsItems.floodplainInnovators')}</button>
               </div>
             </div>
           </div>

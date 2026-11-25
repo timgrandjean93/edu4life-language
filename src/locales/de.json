@@ -32,7 +32,8 @@
       "blueGreenSpace4All": "Blue-Green Space4All",
       "wetlandFresk": "Wetland Fresk",
       "wetland4Life": "Wetland4Life",
-      "exploreWetEduRepository": "Erkunde das Wet-Edu-Repository"
+      "exploreWetEduRepository": "Erkunde das Wet-Edu-Repository",
+      "floodplainInnovators": "Floodplain Innovators Contest"
     }
   },
   "cookieConsent": {
@@ -74,9 +75,59 @@
       "treatmentwetlands": "Konstruierte Feuchtgebiete",
       "bluegreen": "Blue-Green Space 4 All",
       "environmentalToolbox": "Wet-Edu-Repository",
+      "floodplainInnovators": "Floodplain Innovators Contest",
       "privacy": "Privacy Policy",
       "cookies": "Cookie Policy",
       "termsofuse": "Terms of Use"
+    }
+  },
+  "floodplainInnovatorsPage": {
+    "title": "Floodplain Innovators Contest",
+    "subtitle": "Wettbewerb: Modelle von Feuchtgebietsfunktionen",
+    "aboutTitle": "Über den Wettbewerb",
+    "about": "Schülerinnen und Schüler im Alter von 6 bis 19 Jahren waren eingeladen, am FLOODPLAIN INNOVATORS: Wetland Functions Modelling Contest teilzunehmen, einem internationalen Wettbewerb des Projekts Restore4Life. Der Wettbewerb zeigt, wie Feuchtgebiete das menschliche Wohlbefinden stützen: Sie liefern Ressourcen, mildern Hochwasser und Dürre, filtern Schadstoffe und haben kulturellen Wert. Die Teilnehmenden haben diese Rollen mit selbst gebauten Modellen, Brettspielen, Kurzfilmen oder Bilderbüchern dargestellt. Hier sind die Ergebnisse.",
+    "results": "Ergebnisse",
+    "seeVideo": "Video abspielen",
+    "openOnYouTube": "Auf YouTube öffnen",
+    "readMore": "Buch lesen",
+    "source": "Originalseite auf restore4life.eu ansehen",
+    "invitationTitle": "Ihr seid dran",
+    "invitation": "Der Wettbewerb ist vorbei, aber wir freuen uns immer, selbst gemachte Projekte von Schulen aufzunehmen. Das ist eine starke Art zu lernen und zeigt, warum die Wiederherstellung von Feuchtgebieten wichtig ist.",
+    "invitationChallenge": "Möchte eure Klasse die Herausforderung annehmen und ein Spiel, ein Video oder ein Bilderbuch über die Wiederherstellung von Feuchtgebieten machen? Gestaltet es und teilt es mit uns!",
+    "invitationAction": "Teilt es mit uns",
+    "bannerLead": "Spiele, Filme und Bilderbücher von Schulen aus ganz Europa.",
+    "bannerCta": "Ergebnisse ansehen",
+    "categories": {
+      "boardGames": "Brettspiele",
+      "movies": "Filme",
+      "models": "Feuchtgebietsmodelle",
+      "books": "Bilderbücher"
+    },
+    "team": "Team",
+    "school": "Schule",
+    "country": "Land",
+    "award": "Preis",
+    "countries": {
+      "bg": "Bulgarien",
+      "sk": "Slowakei",
+      "be": "Belgien",
+      "rs": "Serbien",
+      "es": "Spanien",
+      "ua": "Ukraine",
+      "se": "Schweden"
+    },
+    "awards": {
+      "bestBoardGame": "Bestes Brettspiel",
+      "mostDocumentedBoardGame": "Am besten dokumentiertes Brettspiel",
+      "mostInnovativeBoardGame": "Innovativstes Brettspiel",
+      "mostCreativeBoardGame": "Kreativstes Brettspiel",
+      "mostOriginalBoardGame": "Originellstes Brettspiel",
+      "bestMovie": "Bester Film",
+      "bestAnimatedMovie": "Bester Animationsfilm",
+      "bestWetlandModel": "Bestes Feuchtgebietsmodell",
+      "mostCreativeWetlandModel": "Kreativstes Feuchtgebietsmodell",
+      "bestPictureBook": "Bestes Bilderbuch",
+      "mostOriginalPictureBook": "Originellstes Bilderbuch"
     }
   },
   "carbonPage": {

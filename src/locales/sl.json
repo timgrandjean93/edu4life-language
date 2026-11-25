@@ -32,7 +32,8 @@
         "blueGreenSpace4All": "Blue-Green Space4All",
         "wetlandFresk": "Wetland Fresk",
         "wetland4Life": "Wetland4Life",
-        "exploreWetEduRepository": "Razišči Wet-Edu repozitorij"
+        "exploreWetEduRepository": "Razišči Wet-Edu repozitorij",
+        "floodplainInnovators": "Floodplain Innovators Contest"
       }
     },
     "footer": {
@@ -81,9 +82,59 @@
         "treatmentwetlands": "Stran: Rastlinske čistilne naprave",
         "bluegreen": "Blue-Green Space4All",
         "environmentalToolbox": "Okoljska zbirka orodij",
+        "floodplainInnovators": "Floodplain Innovators Contest",
         "privacy": "Politika zasebnosti",
         "cookies": "Politika piškotkov",
         "termsofuse": "Pogoji uporabe"
+      }
+    },
+    "floodplainInnovatorsPage": {
+      "title": "Floodplain Innovators Contest",
+      "subtitle": "Tekmovanje: modeli funkcij mokrišč",
+      "aboutTitle": "O tekmovanju",
+      "about": "Učenci, stari od 6 do 19 let, so bili povabljeni na FLOODPLAIN INNOVATORS: Wetland Functions Modelling Contest, mednarodno tekmovanje projekta Restore4Life. Tekmovanje pokaže, kako mokrišča podpirajo blaginjo ljudi: dajejo vire, blažijo poplave in sušo, filtrirajo onesnaženje in imajo kulturno vrednost. Udeleženci so te vloge pokazali z lastnimi modeli, družabnimi igrami, kratkimi filmi ali slikanicami. Tu so rezultati.",
+      "results": "Rezultati",
+      "seeVideo": "Predvajaj video",
+      "openOnYouTube": "Odpri na YouTubu",
+      "readMore": "Preberi knjigo",
+      "source": "Poglej izvirno stran na restore4life.eu",
+      "invitationTitle": "Na vas je vrsta",
+      "invitation": "Tekmovanje je končano, a vedno z veseljem dodamo izdelke, ki so jih šole naredile same. To je močan način učenja in pokaže, zakaj je obnova mokrišč pomembna.",
+      "invitationChallenge": "Ali želi vaš razred sprejeti izziv in izdelati igro, video ali slikanico o obnovi mokrišč? Izdelajte jo in jo delite z nami!",
+      "invitationAction": "Delite z nami",
+      "bannerLead": "Igre, filmi in slikanice šol iz vse Evrope.",
+      "bannerCta": "Poglejte rezultate",
+      "categories": {
+        "boardGames": "Družabne igre",
+        "movies": "Filmi",
+        "models": "Modeli mokrišč",
+        "books": "Slikanice"
+      },
+      "team": "Ekipa",
+      "school": "Šola",
+      "country": "Država",
+      "award": "Nagrada",
+      "countries": {
+        "bg": "Bolgarija",
+        "sk": "Slovaška",
+        "be": "Belgija",
+        "rs": "Srbija",
+        "es": "Španija",
+        "ua": "Ukrajina",
+        "se": "Švedska"
+      },
+      "awards": {
+        "bestBoardGame": "Najboljša družabna igra",
+        "mostDocumentedBoardGame": "Najbolje dokumentirana družabna igra",
+        "mostInnovativeBoardGame": "Najbolj inovativna družabna igra",
+        "mostCreativeBoardGame": "Najbolj ustvarjalna družabna igra",
+        "mostOriginalBoardGame": "Najbolj izvirna družabna igra",
+        "bestMovie": "Najboljši film",
+        "bestAnimatedMovie": "Najboljši animirani film",
+        "bestWetlandModel": "Najboljši model mokrišča",
+        "mostCreativeWetlandModel": "Najbolj ustvarjalen model mokrišča",
+        "bestPictureBook": "Najboljša slikanica",
+        "mostOriginalPictureBook": "Najbolj izvirna slikanica"
       }
     },
     "carbonPage": {

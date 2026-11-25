@@ -32,7 +32,8 @@
       "blueGreenSpace4All": "Blue-Green Space4All",
       "wetlandFresk": "Wetlands Fresk",
       "wetland4Life": "Wetland4Life",
-      "exploreWetEduRepository": "WET-EDU archív "
+      "exploreWetEduRepository": "WET-EDU archív ",
+      "floodplainInnovators": "Floodplain Innovators Contest"
     }
   },
   "footer": {
@@ -81,9 +82,59 @@
       "treatmentwetlands": "Mokraďné čistiarne",
       "bluegreen": "Blue-Green Space4All",
       "environmentalToolbox": "Environmental Toolbox",
+      "floodplainInnovators": "Floodplain Innovators Contest",
       "privacy": "Privacy Policy",
       "cookies": "Cookie Policy",
       "termsofuse": "Terms of Use"
+    }
+  },
+  "floodplainInnovatorsPage": {
+    "title": "Floodplain Innovators Contest",
+    "subtitle": "Súťaž: modely funkcií mokradí",
+    "aboutTitle": "O súťaži",
+    "about": "Žiaci vo veku od 6 do 19 rokov boli pozvaní do súťaže FLOODPLAIN INNOVATORS: Wetland Functions Modelling Contest, medzinárodnej súťaže projektu Restore4Life. Súťaž ukazuje, ako mokrade podporujú ľudské blaho: poskytujú zdroje, zmierňujú povodne a suchá, filtrujú znečistenie a majú kultúrnu hodnotu. Účastníci tieto úlohy ukázali vlastnými modelmi, stolovými hrami, krátkymi filmami alebo obrázkovými knihami. Tu sú výsledky.",
+    "results": "Výsledky",
+    "seeVideo": "Prehrať video",
+    "openOnYouTube": "Otvoriť na YouTube",
+    "readMore": "Prečítať knihu",
+    "source": "Pozrieť pôvodnú stránku na restore4life.eu",
+    "invitationTitle": "Ste na rade",
+    "invitation": "Súťaž sa skončila, ale vždy radi pridáme diela, ktoré vytvorili školy. Je to silný spôsob učenia a ukazuje, prečo je obnova mokradí dôležitá.",
+    "invitationChallenge": "Chce vaša trieda prijať výzvu a vytvoriť hru, video alebo obrázkovú knihu o obnove mokradí? Vytvorte ju a podeľte sa o ňu s nami!",
+    "invitationAction": "Podeľte sa s nami",
+    "bannerLead": "Hry, filmy a obrázkové knihy škôl z celej Európy.",
+    "bannerCta": "Pozrieť výsledky",
+    "categories": {
+      "boardGames": "Stolové hry",
+      "movies": "Filmy",
+      "models": "Modely mokradí",
+      "books": "Obrázkové knihy"
+    },
+    "team": "Tím",
+    "school": "Škola",
+    "country": "Krajina",
+    "award": "Cena",
+    "countries": {
+      "bg": "Bulharsko",
+      "sk": "Slovensko",
+      "be": "Belgicko",
+      "rs": "Srbsko",
+      "es": "Španielsko",
+      "ua": "Ukrajina",
+      "se": "Švédsko"
+    },
+    "awards": {
+      "bestBoardGame": "Najlepšia stolová hra",
+      "mostDocumentedBoardGame": "Najlepšie zdokumentovaná stolová hra",
+      "mostInnovativeBoardGame": "Najinovatívnejšia stolová hra",
+      "mostCreativeBoardGame": "Najkreatívnejšia stolová hra",
+      "mostOriginalBoardGame": "Najoriginálnejšia stolová hra",
+      "bestMovie": "Najlepší film",
+      "bestAnimatedMovie": "Najlepší animovaný film",
+      "bestWetlandModel": "Najlepší model mokrade",
+      "mostCreativeWetlandModel": "Najkreatívnejší model mokrade",
+      "bestPictureBook": "Najlepšia obrázková kniha",
+      "mostOriginalPictureBook": "Najoriginálnejšia obrázková kniha"
     }
   },
   "carbonPage": {
